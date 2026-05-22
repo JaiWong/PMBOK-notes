@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/PMBOK/C303_PMBOK_EXAM_NOTES_STYLIZED.html"
+    }
+  ]
+}
