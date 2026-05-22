@@ -1,0 +1,318 @@
+--- Page 1 ---
+Official (Closed) \ Non-Sensitive
+C303 IT Project Management
+Lesson 3
+
+
+
+--- Page 2 ---
+Official (Closed) \ Non-Sensitive
+Learning Outcomes
+ State the purpose of project management
+ Distinguish between project management plans, project management documents and 
+product development documents
+ Determine appropriate project methodology, methods and practices
+ Explain the Delivery Approaches: Predictive, Adaptive, and Hybrid Methods
+2
+
+
+--- Page 3 ---
+Official (Closed) \ Non-Sensitive
+Project Management - A Tree Swing Story
+3
+
+
+
+--- Page 4 ---
+Official (Closed) \ Non-Sensitive
+Recap: What is a Project?
+A project is a temporary endeavor undertaken to create a unique product, service, or 
+result.
+Fulfillment of project objectives may produce:
+ A unique product
+ A unique service or a capability to perform a service
+ A unique result, such as an outcome or document
+ A unique combination of one or more products, services, or results
+Projects are different from operations. Operations have on-going, repetitive activities, such 
+as accounting or production.
+4
+
+
+--- Page 5 ---
+Official (Closed) \ Non-Sensitive
+Project Temporary endeavor
+Projects are temporary, but their deliverables may exist beyond the end of the project.
+Projects may produce deliverables of a social, economic, material, or environmental nature.
+The end of the project is reached :
+ The project’s objectives have been achieved
+ The objectives will not or cannot be met
+ Funding is exhausted or no longer available for allocation to the project
+ The need for the project no longer exists
+ The human or physical resources are no longer available
+ The project is terminated for legal cause or convenience
+5
+Read Details in PMBOK Guide 6th Edition Part 1: 1.2.1 Projects
+
+
+--- Page 6 ---
+Official (Closed) \ Non-Sensitive
+Project Management
+Project management is the application of knowledge, skills, tools, and techniques to project 
+activities to meet the project requirements.
+Project management enables organizations to execute projects effectively and efficiently.
+Poorly managed projects or the absence of project management may result in:
+ Missed deadlines
+ Cost overruns
+ Poor quality
+ Rework
+6
+ Uncontrolled expansion of the project
+ Loss of reputation for the organization
+ Unsatisfied stakeholders
+ Failure in achieving the objectives for 
+which the project was undertaken
+Read Details in PMBOK Guide 6th Edition Part 1: 1.2.2 The Importance of Project Management
+
+
+--- Page 7 ---
+Official (Closed) \ Non-Sensitive
+Project Management
+Managing a project typically includes but is not limited to:
+ Identifying project requirements;
+ Addressing the various needs, concerns, and expectations of stakeholders;
+ Establishing and maintaining active communication with stakeholders;
+ Managing resources; and
+ Balancing the competing project constraints typically include: Scope, Schedule, Cost, 
+Quality, Resources, and Risk.
+7
+Read Details in PMBOK Guide 6th Edition Part 2: 1.1 Projects and Project Management
+
+
+--- Page 8 ---
+Official (Closed) \ Non-Sensitive
+Triple Constraints in Project Management
+The triple constraints of project 
+management describe the interdependency 
+between the three cornerstones of a project.
+Scope, Schedule, Cost form the building 
+blocks of any project plans, and yet in 
+nature they are opposing constraints.
+8
+Quality
+Scope / 
+Requirement
+Time / 
+Schedule
+Cost / 
+Budget
+
+
+--- Page 9 ---
+Official (Closed) \ Non-Sensitive
+Relationship of Project, Program, Portfolio
+ A project may be managed in three separate scenarios: as a stand-alone project 
+(outside of a portfolio or program), within a program, or within a portfolio.
+ A program is defined as a group of related projects, subsidiary programs, and program 
+activities managed in a coordinated manner to obtain benefits not available from 
+managing them individually.
+ A portfolio is defined as projects, programs, subsidiary portfolios, and operations 
+managed as a group to achieve strategic objectives.
+9
+Read Details in PMBOK Guide 6th Edition 1.2.3 Relationship of Project, Program, Portfolio, and Operations Management
+
+
+--- Page 10 ---
+Official (Closed) \ Non-Sensitive
+Relationship of Project, Program, Portfolio
+Portfolios, programs, and projects are aligned with or driven by organizational strategies 
+and differ in the way each contributes to the achievement of strategic goals:
+ Portfolio management aligns portfolios with organizational strategies by selecting the 
+right programs or projects, prioritizing the work, and providing the needed resources.
+ Program management harmonizes its program components and controls 
+interdependencies in order to realize specified benefits.
+ Project management enables the achievement of organizational goals and objectives.
+Program and project management focus on doing programs and projects the “right” way; 
+and Portfolio management focuses on doing the “right” programs and projects.
+10
+
+
+--- Page 11 ---
+Official (Closed) \ Non-Sensitive
+Relationship of Project, Program, Portfolio
+11
+
+
+
+--- Page 12 ---
+Official (Closed) \ Non-Sensitive
+Relationship of Project, Program, Portfolio
+12
+
+
+
+--- Page 13 ---
+Official (Closed) \ Non-Sensitive
+Role of Project Manager
+ The project manager leads the project team to meet the project’s objectives and 
+stakeholders’ expectations.
+ Many project managers become involved in a project from its initiation through closing. 
+However, in some organizations, a project manager may be involved in evaluation and 
+analysis activities prior to project initiation.
+ The project manager also performs communication roles between the project sponsor, 
+team members, and other stakeholders. He/ she uses soft skills (e.g., interpersonal skills 
+and the ability to manage people) to balance the conflicting and competing goals of the 
+project stakeholders in order to achieve consensus.
+ The role of a project manager is distinct from that of a functional manager or operations 
+manager.
+13
+
+
+--- Page 14 ---
+Official (Closed) \ Non-Sensitive
+Project Stakeholders
+A stakeholder is an individual, group, or organization that may affect, be affected by, or 
+perceive itself to be affected by a decision, activity, or outcome of a project.
+Examples of Internal Stakeholders:
+ Sponsor
+ Resource manager,
+ Project management office (PMO)
+ Portfolio steering committee
+ Program manager
+ Project managers of other projects
+ Team members
+14
+Examples of External Stakeholders:
+ Customers
+ End users
+ Suppliers
+ Shareholders
+ Regulatory bodies
+ Competitors
+Read Details in PMBOK Guide 6th Edition Part 2: 1.6 Projects Stakehoders
+
+
+--- Page 15 ---
+Official (Closed) \ Non-Sensitive
+Project Artifacts
+The project manager and the project management team select and adapt the appropriate 
+artifacts for use on their specific project. Project Artifacts includes project management 
+processes, inputs, tools, techniques, outputs, enterprise environmental factors (EEFs) and 
+organizational process assets (OPAs).
+The Project Management Plan is one of the primary project artifacts, but there are other 
+documents that are not part of the project management plan that are used to manage the 
+project. These other documents are called project documents.
+The Project Manager is accountable for identifying the project documents needed for a 
+process and the project documents that will be updated as an output of a process.
+15
+
+
+--- Page 16 ---
+Official (Closed) \ Non-Sensitive
+Project Management Plan and Project Documents
+16
+Read Details in PMBOK Guide 6th Edition Part 2: 1.11 Tailoring the Project Artifacts
+
+
+--- Page 17 ---
+Official (Closed) \ Non-Sensitive
+Project Life Cycle
+A project life cycle is the series of phases that a project passes through from its start to its 
+completion. The life cycle provides the basic framework for managing the project. 
+A project phase is a collection of logically related project activities that culminates in the 
+completion of one or more deliverables. The phases can be sequential, iterative, or 
+overlapping.
+A typical project follows the following project life cycle structure:
+17
+
+
+
+--- Page 18 ---
+Official (Closed) \ Non-Sensitive
+Project Life Cycle
+Cost and staffing levels are low at the start, increase as the work is carried out, and drop 
+rapidly as the project draws to a close.
+Risk is greatest at the start of the project.
+Cost of making changes and correcting errors typically increases substantially as the project 
+approaches completion.
+18
+Read Details in PMBOK Guide 6th Edition Part 2: 1.5 The Project Life Cycle
+
+
+--- Page 19 ---
+Official (Closed) \ Non-Sensitive
+Development Approach
+ Deliverable: Any unique and verifiable product, result, or capability to per form a service that is 
+required to be produced to complete a process, phase, or project.
+ Development Approach: A method used to create and evolve the product, service, or result 
+during the project life cycle, such as a predictive, iterative, incremental, adaptive, or hybrid method.
+ Cadence: A rhythm of activities conducted throughout the project. 
+ Project Phase: A collection of logically related project activities that culminates in the completion 
+of one or more deliverables.
+ Project Life Cycle: The series of phases that a project passes through from its start to its 
+completion.
+19
+Read Details in PMBOK Guide 7th Edition: 2.3 Development Approach and Life Cycle Performance Domain
+
+
+--- Page 20 ---
+Official (Closed) \ Non-Sensitive
+Delivery Cadence
+Delivery cadence refers to the timing and frequency of project deliverables.
+ Single delivery
+Projects that have a single delivery deliver at the end of the project.
+ Multiple Deliveries
+Some projects have multiple deliveries. A project may have multiple components that are 
+delivered at different times throughout the project. 
+ Periodic Deliveries
+Periodic deliveries are like multiple deliveries, but they are on a fixed delivery schedule, 
+such as monthly or bimonthly.
+ Continuous Delivery
+Continuous delivery is the practice of delivering feature increments immediately to 
+customers, often through the use of small batches of work and automation technology.
+20
+
+
+--- Page 21 ---
+Official (Closed) \ Non-Sensitive
+Iterative and Incremental Development
+21
+
+
+
+--- Page 22 ---
+Official (Closed) \ Non-Sensitive
+Selecting a Development Approach
+There are several factors that influence the selection of a development approach.
+22
+Read Details in PMBOK Guide 7th Edition: 2.3.4 Considerations For Selecting A Development Approach
+Product, Service, or 
+Result
+Project Organization
+ Degree of 
+innovation
+ Requirements 
+certainty
+ Scope stability
+ Ease of change
+ Delivery options
+ Risk
+ Safety 
+requirements
+ Regulations
+ Stakeholders
+ Schedule 
+Constraints
+ Funding 
+Availability
+ Organizational 
+Structure
+ Culture
+ Organizational 
+Capability
+ Project Team Size 
+And Location
+
+
+--- Page 23 ---
+Official (Closed) \ Non-Sensitive
+Thank you!

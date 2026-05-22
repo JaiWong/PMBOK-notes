@@ -1,0 +1,16 @@
+# Extraction Index
+
+- C303 Lesson 1 6P.pdf -> C303 Lesson 1 6P.txt (6020 chars)
+- C303 Lesson 10 Individual Worksheet-done (1).docx -> C303 Lesson 10 Individual Worksheet-done (1).txt (5119 chars)
+- C303 Lesson 2 Team Worksheet.docx -> C303 Lesson 2 Team Worksheet.txt (8506 chars)
+- C303 Lesson 3 6P.pdf -> C303 Lesson 3 6P.txt (10960 chars)
+- C303 Lesson 3 Team Problem Statement Answers.docx -> C303 Lesson 3 Team Problem Statement Answers.txt (7021 chars)
+- C303 Lesson 4 Individual Worksheet-done.docx -> C303 Lesson 4 Individual Worksheet-done.txt (5144 chars)
+- C303 Lesson 5 6P.pdf -> C303 Lesson 5 6P.txt (9314 chars)
+- C303 Lesson 6 Individual Worksheet-done.docx -> C303 Lesson 6 Individual Worksheet-done.txt (3367 chars)
+- C303 Lesson 7 6P.pdf -> C303 Lesson 7 6P.txt (12624 chars)
+- C303 Lesson 7 Team Problem Statement-done.docx -> C303 Lesson 7 Team Problem Statement-done.txt (2644 chars)
+- C303 Lesson 8 Individual Worksheet-done.docx -> C303 Lesson 8 Individual Worksheet-done.txt (4925 chars)
+- C303 Lesson 9 6P.pdf -> C303 Lesson 9 6P.txt (17767 chars)
+- PMBOK 6 EN.pdf -> PMBOK 6 EN.txt (1776534 chars)
+- PMBOK-7th Edition.pdf -> PMBOK-7th Edition.txt (683301 chars)

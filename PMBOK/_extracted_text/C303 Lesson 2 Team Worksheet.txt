@@ -1,0 +1,117 @@
+Lesson 2 Worksheet
+Section A: Defining the Requirements, Constraints, and Assumptions
+(Jairus did this)
+What are the specific requirements for the themed party proposal as outlined in the problem statement?
+The party must be a 3-hour year-end celebration for the whole department 
+It will be held in the office dining area next to the pantry 
+The party must have a clear and distinct theme 
+Food, decorations, games, and prizes must match the chosen theme 
+Food must be ordered from licensed providers only 
+All decorations and game prizes must be newly purchased 
+Staff are not allowed to contribute personal items for decorations or prizes 
+A detailed event schedule must be prepared, including food time, games, and announcements 
+The party theme and a sketch of the decorated venue must be submitted to the project sponsor for approval first 
+The total budget must not exceed $600
+How do you define a requirement in the context of planning the themed party?
+A requirement is something that must be included or completed for the project to be successful. It is like the “must-have” part of the project. For example, having a clear party theme, staying within the budget, using licensed food providers, and preparing the venue sketch are all requirements because they are stated in the problem.
+What are the constraints for the themed party proposal as outlined in the problem statement?
+The constraints are the limits we must follow while planning the party. One major constraint is the budget limit of $600. Another constraint is the location because the event must be held in the office dining area only. We also cannot rent or buy extra speakers or projectors because we must use existing office equipment. Only our own team members can handle the planning and execution, so we cannot hire outside help. The party duration is also fixed at 3 hours.
+What is the difference between a constraint and a requirement in the context of your themed party proposal?
+A requirement is something we must achieve, while a constraint is something that limits how we can achieve it. For example, having a themed party is a requirement because it must be done. Staying within $600 is a constraint because it limits how much we can spend. Requirements are the goals, while constraints are the restrictions.
+What are some of the assumptions made?
+We can assume all members are available during the event to assist with organisation work and office supplies like microphones and projectors are working.
+How might assumptions about the party affect your planning and execution?
+Assumptions can affect planning because if they are wrong, problems may happen. If a team member is absent, work may be delayed. If the projector is spoiled, our presentation or games may be affected. That is why we should always have backup plans just in case.
+Section B: Planning Considerations Jabriel 7-11, Yong Hao 12- 13
+List the tasks required to plan the themed party. Which tasks should be prioritized to ensure successful execution?
+Tasks required
+Decide on party theme
+Create decoration concept and layout sketch
+Get theme and design approval from project sponsorPlan budget allocation (food, decorations, prizes)
+Source food from licensed providers
+Purchase decorations and game prizes
+Plan games and activities
+Prepare event schedule (3-hour programme)
+Assign roles and responsibilities within team
+Set up venue (dining area + equipment)
+Coordinate logistics (food delivery, setup timing)
+Prepare presentation (proposal + cost + visuals)
+Tasks to prioritize
+Theme selection + approval
+→ Everything (food, decorations, activities) depends on this
+Budget planning
+→ Must stay within $600, affects all decisions
+Food sourcing (licensed providers)
+→ Critical requirement and needs early booking
+Decoration & layout planning
+→ Needed for approval and overall theme consistency
+Event schedule planning
+→ Ensures smooth flow during the 3-hour event
+Procurement (decorations & prizes)
+→ Must be purchased early to avoid delays
+Why is identifying stakeholders crucial for the themed party, and who are they?
+Identifying stakeholders is crucial because they are the people who influence, approve, fund, or are affected by the event. Knowing who they are helps ensure:	
+Requirements are clearly understood 
+Approval is obtained on time 
+Budget and expectations are managed 
+The event meets everyone’s needs 
+Risks and issues are minimized
+Stakeholders for the themed party
+Project sponsor (department manager)
+→ Approves theme, budget, and final proposal 
+Project team (your group members)
+→ Plan and execute the event 
+Department employees (attendees)
+→ End users of the party experience 
+Food vendors / suppliers
+→ Provide catering services 
+Office management / facilities team
+→ Ensure venue, space, and equipment availability
+How is your team organized for planning the party, and what roles will each member play?
+How will you allocate the budget across different aspects of the party, such as food, decorations, and prizes?
+Allocation:
+Food and drinks-40%
+Decorations-30%
+Game prizes-20%
+Backup funds-10%
+What is your plan for managing risks associated with the themed party, such as supplier issues or budget overruns?
+Supplier issues
+Risks:
+Food arrives late or not at all
+Poor quality or wrong order
+Mitigation plan:
+Choose reliable, licensed vendors with good reviews
+Place orders early and confirm 1–2 days before event
+Have a backup supplier ready
+Order slightly earlier delivery time (buffer)
+Assign a team member to liaise with vendor
+Have a backup supplier ready
+Order slightly earlier delivery time (buffer)
+What is the purpose of creating a schedule for the themed party, and what should it include?
+The schedule should include key details such as the timeline of the event (start and end time), setup and preparation periods, the sequence of activities or games, food serving times, and cleanup.
+What potential challenges might arise during the planning and execution of the party, and how can you address them?
+Potential challenges could be poor time management or delays during the event. Without proper coordination, activities may overrun or start late. Creating a clear schedule with buffer time and assigning team members to monitor the timeline can help keep everything on track.
+Section C: Understand the Project Management Framework –Yong Hao Section C
+What are the characteristics of a project? 
+A project is a temporary goal with a clear start and end that aims to create a unique product, service, or result. It has specific goals in mind, requiring resources such as time, cost, and people, and involves a certain risk and uncertainty. Projects are also progressively elaborated, meaning details are refined as the project develops.
+How does the themed party proposal qualify as a project based on its characteristics?
+The themed party proposal qualifies as a project because it has a fixed timeline and delivers a unique experience based on the chosen theme. It also requires planning, budgeting, and coordination of resources like decorations, food, and manpower
+How does the role of a project manager align with the responsibilities of your team leader in the party planning?
+The role of a project manager aligns closely with the team leader in party planning, as both are responsible for organizing tasks, managing resources, and coordinating team members.
+Section D: Relating Your Experience –Yong Hao
+Why is reflecting on your experience with the themed party proposal important for future projects?
+Reflecting on your experience with the themed party proposal is important because it helps you identify what worked well and what did not, allowing you to improve future projects.
+Reflect on a challenge you faced while planning the themed party. How did you use PMBOK problem-solving techniques to overcome it?
+One challenge we faced while planning the themed party was deciding on the games and food, as we were unsure what the staff would enjoy. To overcome this, we applied PMBOK problem-solving techniques by first identifying the issue clearly and gathering input from stakeholders. We conducted a  survey to understand preferences and used this data to guide our decisions.
+
+
+--- Table 1 ---
+References: PMBOK Guide 6th Edition Part 3: Glossary
+
+
+--- Table 2 ---
+Drawn by Jairus Wong
+
+
+--- Table 3 ---
+References: PMBOK Guide 6th Edition Part 1: 1.2.1 Projects PMBOK Guide 6th Edition Part 1: 1.8 Project Management Knowledge Areas PMBOK Guide 6th Edition Part 1: 3 The Role of the Project Manager

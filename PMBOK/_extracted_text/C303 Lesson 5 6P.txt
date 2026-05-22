@@ -1,0 +1,424 @@
+--- Page 1 ---
+Official (Closed) \ Non-Sensitive
+C303 IT Project Management
+Lesson 5
+
+
+
+--- Page 2 ---
+Official (Closed) \ Non-Sensitive
+Learning Outcomes
+ State the purpose of scope management
+ Describe the processes related to scope management
+ Explain the causes and impact of scope creep 
+ Explain the organisation, roles and responsibilities of change control board in managing scope 
+creep
+ Explain the purpose of a work breakdown structure (WBS) and its components such as 
+milestones and deliverables
+2
+
+
+--- Page 3 ---
+Official (Closed) \ Non-Sensitive
+Project Scope Management
+Project Scope Management includes the processes required to ensure that the project 
+includes all the work required, and only the work required, to complete the project 
+successfully.
+The Project Scope Management processes are:
+1. Plan Scope Management
+2. Collect Requirements
+3. Define Scope
+4. Create WBS
+5. Validate Scope
+6. Control Scope
+3
+Read Details in PMBOK Guide 6th Edition Part 1: 5. Project Scope Management
+
+
+--- Page 4 ---
+Official (Closed) \ Non-Sensitive
+Project Scope Management Overview
+4
+
+
+
+--- Page 5 ---
+Official (Closed) \ Non-Sensitive
+Plan Scope Management
+Plan Scope Management is the process of creating a scope management plan that 
+documents how the project and product scope will be defined, validated, and controlled. 
+5
+
+
+
+--- Page 6 ---
+Official (Closed) \ Non-Sensitive
+Collect Requirements 
+Collect Requirements is the process of determining, documenting, and managing 
+stakeholder needs and requirements to meet objectives. 
+6
+
+
+
+--- Page 7 ---
+Official (Closed) \ Non-Sensitive
+Collect Requirements: Tools and Techniques
+ Expert Judgment
+Expertise should be considered from individuals or groups with specialized knowledge.
+ Data Gathering
+o Brainstorming
+o Interviews
+o Focus groups
+o Questionnaires and surveys
+o Benchmarking
+7
+
+
+--- Page 8 ---
+Official (Closed) \ Non-Sensitive
+Define Scope 
+Define Scope is the process of developing a detailed description of the project and product.
+8
+
+
+
+--- Page 9 ---
+Official (Closed) \ Non-Sensitive
+Project Charter and Project Scope Statement
+ Define Scope: Inputs
+o Project Charter
+The project charter provides the high-level project description, product characteristics, and 
+approval requirements.
+ Define Scope: Outputs
+o Project Scope Statement
+The project scope statement is the description of the project scope, major deliverables, 
+assumptions, and constraints. The project scope statement documents the entire scope, including 
+project and product scope.
+9
+
+
+--- Page 10 ---
+Official (Closed) \ Non-Sensitive
+Elements of the Project Charter and Project Scope Statement
+10
+
+
+
+--- Page 11 ---
+Official (Closed) \ Non-Sensitive
+Create WBS
+Create WBS is the process of subdividing project deliverables and project work into smaller, 
+more manageable components. The key benefit of this process is that it provides a 
+framework of what has to be delivered. 
+11
+Read Details in PMBOK Guide 6th Edition Part 2: 3.5 Create WBS
+
+
+--- Page 12 ---
+Official (Closed) \ Non-Sensitive
+Create WBS: Decomposition
+Decomposition of the total project work into work packages generally involves the following 
+activities:
+ Identifying and analyzing the deliverables and related work,
+ Structuring and organizing the WBS,
+ Decomposing the upper WBS levels into lower-level detailed components,
+ Developing and assigning identification codes to the WBS components, and
+ Verifying that the degree of decomposition of the deliverables is appropriate.
+12
+
+
+--- Page 13 ---
+Official (Closed) \ Non-Sensitive
+Elements in WBS
+ Phase: Refers to a stage in the life cycle or methodology adopted by the project.
+ Deliverable: Refers to outcomes such as presentation, reports, prototypes, website, or 
+hardware
+o Naming convention: Noun 
+o E.g. Project Documentation; Website
+ Activity / Task: Refers to work to be performed.
+o Naming convention: Verb Noun 
+o E.g. install Database; conduct Meeting, develop prototype
+o Assign an ActivityID or TaskID to each Activity / Task.
+ Milestone: Refers to a significant event or achievement that provides evidence that a 
+deliverable has being completed or a phase is formally over. It is usually marked as 0 day 
+duration on Microsoft Project. 
+o Naming convention: Named as past events. 
+o E.g. “Testing Completed”,  Test Results Signoff 
+13
+
+
+--- Page 14 ---
+Official (Closed) \ Non-Sensitive
+Steps to solve the problem
+14
+Identify the scope of the project including all 
+deliverables to complete the project
+Identify the activities/tasks needed to create the deliverables
+Identify any significant milestones for the deliverables
+Organise the deliverables, activities and milestones into work 
+packages, using either phase and/or product approach
+Decompose the deliverables of the project into manageable 
+parts, including project management deliverables
+
+
+--- Page 15 ---
+Official (Closed) \ Non-Sensitive
+Step 1: Identify All Deliverables
+15
+Deliverable #7
+Deliverable #8
+Deliverable #4
+Deliverable #2
+Deliverable #1
+Deliverable #5
+Deliverable #9
+Deliverable #6
+Deliverable #3
+
+
+--- Page 16 ---
+Official (Closed) \ Non-Sensitive
+Step 2: Identify corresponding activities
+16
+Activity 3.1
+Activity 3.2
+Activity 9.1
+Activity 9.2
+Activity 9.3
+Activity 7.4
+Activity 7.3
+Activity 7.1
+Activity 7.5
+Activity 7.2
+Deliverable #7
+Activity 8.1
+Activity 8.2
+Deliverable #8
+Activity 2.1
+Activity 2.2
+Deliverable #2
+Activity 1.2
+Activity 1.1
+Activity 1.3
+Deliverable #1
+Activity 5.1
+Activity 5.2
+Deliverable #5
+Deliverable #9
+Deliverable #3
+Deliverable #6
+Activity 6.1
+Deliverable #4
+Activity 4.1
+
+
+--- Page 17 ---
+Official (Closed) \ Non-Sensitive
+Step 3: Identify significant milestones
+17
+Deliverable 9 
+Sign Off
+Activity 3.1
+Activity 3.2
+Activity 9.1
+Activity 9.2
+Activity 9.3
+Deliverable #6
+Activity 7.4
+Activity 7.3
+Activity 7.1
+Activity 7.5
+Activity 7.2
+Deliverable #7 Deliverable #3
+Activity 8.1
+Activity 8.2
+Deliverable #8
+Deliverable #4
+Activity 2.1
+Activity 2.2
+Deliverable #2
+Activity 1.2
+Activity 1.1
+Activity 1.3
+Deliverable #1
+Deliverable 5
+Sign off
+Activity 5.1
+Activity 5.2
+Deliverable #5
+Deliverable #9
+Activity 6.1
+Activity 4.1
+
+
+--- Page 18 ---
+Official (Closed) \ Non-Sensitive
+Step 4: Organise into SDLC Phases for Software 
+Development Projects
+18
+Plan
+Activity 8.1
+Activity 8.2
+Deliverable #8
+Design
+Activity 7.4
+Activity 7.3
+Activity 7.1
+Activity 7.5
+Activity 7.2
+Deliverable #7
+Deliverable #4
+Test
+Activity 2.1
+Activity 2.2
+Deliverable #2
+Analysis
+Activity 1.2
+Activity 1.1
+Activity 1.3
+Deliverable #1
+Deliverable 5
+Sign off
+Activity 5.1
+Activity 5.2
+Deliverable #5
+Build
+Activity 3.1
+Activity 3.2
+Deliverable #3
+Deliverable 9 
+Sign Off
+Activity 9.1
+Activity 9.2
+Activity 9.3
+Deliverable #9
+Activity 4.1
+Deploy
+Deliverable #6
+Activity 6.1
+
+
+--- Page 19 ---
+Official (Closed) \ Non-Sensitive
+Step 5:  Add milestones
+19
+Plan
+Activity 8.1
+Activity 8.2
+Deliverable #8
+Design
+Activity 7.4
+Activity 7.3
+Activity 7.1
+Activity 7.5
+Activity 7.2
+Deliverable #7
+Deliverable #4
+Test
+Activity 2.1
+Activity 2.2
+Deliverable #2
+Analysis
+Activity 1.2
+Activity 1.1
+Activity 1.3
+Deliverable #1
+Deliverable 5
+Sign off
+Activity 5.1
+Activity 5.2
+Deliverable #5
+Build
+Activity 3.1
+Activity 3.2
+Deliverable #3
+Deliverable 9 
+Sign Off
+Activity 9.1
+Activity 9.2
+Activity 9.3
+Deliverable #9
+Test Phase Review 
+& Sign Off 
+Analysis Phase 
+Review & Sign Off
+Build Phase 
+Review & Sign Off 
+Project Mgmt 
+Plans Review & 
+Sign Off
+Design Phase 
+Review & Sign Off 
+Deploy
+Deliverable #6
+Deploy Phase 
+Review & Sign Off 
+Activity 6.1
+Activity 4.1
+Project Name
+
+
+--- Page 20 ---
+Official (Closed) \ Non-Sensitive
+Sample WBS
+Decomposition is a technique used for dividing and subdividing the project scope and 
+project deliverables into smaller, more manageable parts. The work package is the work 
+defined at the lowest level of the WBS for which cost and duration can be estimated and 
+managed.
+20
+Sample WBS Decomposed Down Through Work Packages
+
+
+--- Page 21 ---
+Official (Closed) \ Non-Sensitive
+Sample WBS
+21
+Sample WBS Organized by Phase
+Sample WBS with Major Deliverables
+
+
+--- Page 22 ---
+Official (Closed) \ Non-Sensitive
+Validate Scope
+Validate Scope is the process of formalizing acceptance of the completed project 
+deliverables.
+22
+
+
+
+--- Page 23 ---
+Official (Closed) \ Non-Sensitive
+Control Scope
+Control Scope is the process of monitoring the status of the project and product scope and 
+managing changes to the scope baseline.
+23
+
+
+
+--- Page 24 ---
+Official (Closed) \ Non-Sensitive
+Scope Creep
+Scope creep is the uncontrolled expansion to product or project scope without adjustments 
+to time, cost, and resources. 
+It occurs when features and functionality are added or removed without addressing the 
+effects on time, costs, resources, and quality.
+How can Scope Creep happen?
+ Typically occurred when an end-user approached a developer directly with an idea 
+without the knowledge of the project manager.
+ The team was too eager to promise the client the requested functionalities without 
+consulting his team early to determine if the deadline can be met.
+ The project manager may not be in the best position to evaluate the impact of the new 
+requirements.
+24
+
+
+--- Page 25 ---
+Official (Closed) \ Non-Sensitive
+Scope Creep Implications
+25
+
+
+
+--- Page 26 ---
+Official (Closed) \ Non-Sensitive
+Thank you!

@@ -1,0 +1,57 @@
+Lesson 6 Worksheet
+Section A: Scope Management
+Describe each of the 6 Project Scope Management processes.
+Name the data-gathering techniques that can be used to collect requirements.
+Which technique “involves comparing actual or planned products, processes, and practices to those of comparable organizations to identify best practices, generate ideas for improvement, and provide a basis for measuring performance”?
+	“Benchmarking”
+What is the key benefit of the Define Scope process?
+describes the product, service, or result boundaries and acceptance criteria.
+What are the elements of the Project Charter and Project Scope Statement?
+What is the key benefit of the Validate Scope process?
+It ensures that deliverables are formally accepted by stakeholders, reducing misunderstandings.
+Section B: Scope Creep
+What is scope creep?
+Scope creep is the uncontrolled expansion of project scope without adjustments to time, cost, and resources.
+How do project teams combat scope creep?
+To combat scope creep, project teams use a change control system where all changes are evaluated for the potential value they bring to the project and the potential resources, time, and budget needed to realize the potential value. The project team then presents the changes to the project governance body, product owner, or executive sponsor for formal approval.
+Who is responsible for formally approving changes in a project? 
+What factors arEnsures decisions are reviewed and justifiede considered when evaluating a change request?
+Impact on value delivery
+Alignment with project objectives
+Cost, schedule, and resource impact
+Why is it important to have a change control system in place?
+Maintains alignment with intended value
+Prevents uncontrolled changes (scope creep)
+Ensures decisions are reviewed and justified
+Section C: Work Breakdown Structure (WBS)
+What is a Work Breakdown Structure (WBS)?
+the process of subdividing project deliverables and project work into smaller, more manageable components.
+How are milestones different from deliverables in a WBS?
+Milestones are key point / events(no physical output) while Deliverables are actual completed work/products
+Why is a WBS important in planning a project?
+It provides a framework of what has to be delivered and Helps assign responsibilities.
+How does a WBS help with using resources and managing time?
+Helps organise work such that each team mate has to accomplish their own tasks to create the required deliverable and help everyone stay focused.
+What are the steps to make a good WBS?
+
+
+--- Table 1 ---
+References: PMBOK Guide 6th Edition Part 1: 5. Project Scope Management
+
+
+--- Table 2 ---
+Project Scope Management Process | Description
+Plan Scope Management | The process of creating a scope management plan that documents how the project and product scope will be defined, validated, and controlled.
+Collect Requirements | The process of determining, documenting, and managing stakeholder needs and requirements.
+Define Scope | The process of developing a detailed description of the project and product.
+Create WBS | 
+Validate Scope | The process of formally accepting completed project deliverables.
+Control Scope | 
+
+
+--- Table 3 ---
+References: PMBOK Guide 7th Edition: 2.3 Development Approach and Life Cycle Performance Domain
+
+
+--- Table 4 ---
+References: PMBOK Guide 6th Edition Part 2: 3.5 Create WBS

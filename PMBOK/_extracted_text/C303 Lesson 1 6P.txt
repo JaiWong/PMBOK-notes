@@ -1,0 +1,168 @@
+--- Page 1 ---
+Official (Closed) \ Non-Sensitive
+C303 IT Project Management
+Lesson 1
+
+
+
+--- Page 2 ---
+Official (Closed) \ Non-Sensitive
+Learning Outcomes
+ State the characteristics of a project.
+ State the purpose of project management.
+ State the roles and responsibilities of key stakeholders in an IT project, for example, the 
+project manager, technical lead, business analyst and project sponsor.
+ Explain the structure of a project management framework.
+ Distinguish between project management plans, project management documents, and 
+product development documents.
+2
+
+
+--- Page 3 ---
+Official (Closed) \ Non-Sensitive
+What is a Project?
+A project is a temporary endeavor undertaken to create a unique product, service, or 
+result.
+Fulfillment of project objectives may produce:
+ A unique product
+ A unique service or a capability to perform a service
+ A unique result, such as an outcome or document
+ A unique combination of one or more products, services, or results
+Projects are different from operations. Operations have on-going, repetitive activities, such 
+as accounting or production.
+3
+
+
+--- Page 4 ---
+Official (Closed) \ Non-Sensitive
+Assumptions, Constraints, Risks
+ Assumptions
+Expectations about the future which, if not fulfilled, will have an impact on the project. For 
+example, an assumption that savings achieved will be similar to a project undertaken 
+several years earlier.
+Beliefs of what you assume to be true in the future based on your knowledge, experience or 
+information available on hand
+ Constraints
+Limitations imposed on project
+ Risks
+Uncertain events which may have an impact on the project. For example, the uncertain 
+event may be the unexpected absence of specialist staff, and the impact if this happened 
+would be a delay to the project.
+“You can live with your assumptions, but you must manage your risks.” ~ unknown
+4
+
+
+--- Page 5 ---
+Official (Closed) \ Non-Sensitive
+Process Groups, Processes, Knowledge Areas
+ All of the work to be done on a project is made up of processes.
+ Processes are described in terms of 
+1. Inputs (documents, plans, designs, etc.)
+2. Tools and Techniques (mechanisms applied to inputs)
+3. Outputs (documents, plans, designs, etc.)
+ Processes are categorised into 5 basic process groups and 10 knowledge areas under 
+the Project Management Framework.
+5
+
+
+--- Page 6 ---
+Official (Closed) \ Non-Sensitive
+Project Management Framework
+6
+
+
+
+--- Page 7 ---
+Official (Closed) \ Non-Sensitive
+Process Groups
+ The Process Groups Are NOT Project Life Cycle Phases
+ In software development projects, we can apply the distinct SDLC phases of analysis, 
+design, develop, test etc., and within the phases, some parts of the Process Groups will 
+be repeated for each phases.
+7
+
+
+
+--- Page 8 ---
+Official (Closed) \ Non-Sensitive
+Initiating
+ A project typically starts off with a project sponsor who has some needs to be achieved, 
+provides the funding and expected timeline for the project.
+ In this lesson, the class lecturer is the project sponsor for themed party project.
+ There should be a project manager or project leader appointed to lead the entire team, 
+and to direct and control the activities.
+8
+
+
+--- Page 9 ---
+Official (Closed) \ Non-Sensitive
+Planning
+ Team members may be assigned or selected by the project manager.
+ Project manager should observe the strengths of each team member, distribute tasks 
+based on his/her strengths and interests.
+ After understanding and firming up the requirements, the team needs to develop the 
+timeline, activities and work allocations.
+ The team should also validate that the requirements can be met given the budget and 
+schedule. If not, additional resources or budget required should be discussed and/or 
+requested.
+ Break the main activities into smaller and manageable activities. Prioritize the activities 
+so that the important ones get done first.
+ In addition, the team needs to determine what can go wrong, prevent them, and/or have 
+possible resolutions.
+9
+
+
+--- Page 10 ---
+Official (Closed) \ Non-Sensitive
+Executing
+ The project manager needs to ensure that the project runs smoothly according to 
+plan.(e.g. the party proposal is according to the party theme).
+ Along the way, the project manager needs to provide project stakeholders with regular 
+reports on the progress and issues encountered during the project.
+10
+
+
+--- Page 11 ---
+Official (Closed) \ Non-Sensitive
+Monitoring and Controlling
+ The team needs to ensure that the plan will run accordingly to the given time, budget, 
+and scope.
+ The team also needs to monitor the performance of any vendors or suppliers engaged.
+ The team needs to keep a lookout for risks and have suitable backup plans.
+ When developing the party proposal, your team would have to consistently check that 
+the items in the proposal are in accordance with the party theme.
+11
+
+
+--- Page 12 ---
+Official (Closed) \ Non-Sensitive
+Closing
+ When the event has finally completed, the project team needs to close the project. This 
+may include handover of documentations, equipment, unutilised funds, make final 
+payment, etc.
+ The team would prepare a report or conduct a presentation to the project sponsor.   The 
+report should include feedback from the stakeholders, and document the experiences 
+gathered.
+ The team could celebrate the completion of a successful project.
+12
+
+
+--- Page 13 ---
+Official (Closed) \ Non-Sensitive
+In Summary
+ Project
+A temporary endeavour undertaken to create a unique product, service or result.
+Examples include Final Year Project, Student Overseas Trip, etc.
+ Project management
+The application of knowledge, tools, skills and techniques to manage project activities to 
+meet project desired outcomes.
+ Project manager
+A role or job position that is responsible for ensuring appropriate project management 
+processes are in placed and carried out in order to meet the objectives and deliverables of 
+the project.
+13
+
+
+--- Page 14 ---
+Official (Closed) \ Non-Sensitive
+Thank you!

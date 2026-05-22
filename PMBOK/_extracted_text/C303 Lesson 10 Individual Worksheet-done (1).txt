@@ -1,0 +1,95 @@
+Lesson 10 Individual Worksheet: Schedule Management
+List and describe the processes related to Schedule Management.
+Plan Schedule Management-	 Establishes policies, procedures, and documentation for planning and managing the schedule.
+Define Activities-		Identifies and documents the specific activities needed to produce project deliverables.
+Sequence Activities-	 Identifies and documents relationships among project activities
+Estimate Activity Durations- Estimates the number of work periods required to complete activities
+Develop Schedule-	Analyses activity sequences, durations, and resources to create the project schedule.
+Control Schedule-		Monitors project status and manages changes to the schedule baseline.
+Complete the table with the Project Schedule Management Processes and its Process Groups:
+Using example, explain the four types of dependencies included in the precedence diagramming method (PDM).
+State the differences between the lead and lag in the sequencing of activities.
+Lead allows a successor activity to begin before its predecessor activity is fully completed, which helps shorten the project schedule. In contrast, lag introduces a waiting period between activities, delaying the start or finish of the successor activity.
+An advertisement video shoot takes 5 days to complete, and the video editing will take 7 days. The initial project duration is therefore 12 days.
+If task A is the advertisement video shoot activity and task B is the video editing activity, describe the type of activity dependency between task A and task B.
+Task A (video shoot) and Task B (video editing) have a Finish-to-Start (FS) dependency because editing begins after filming is completed.
+What should the videographer do to bring the project duration down from 12 days to 8 days?
+The videographer should overlap both tasks by starting video editing before filming is fully completed. This applies lead time.
+What is the lead or lag time?
+Original duration = 12 days Desired duration = 8 days
+Lead time = 12 − 8 = 4 days
+Draw the activity dependency diagram for task A and task B.
+Given the Activity Network Diagram below, answer Parts (a) to (g). The durations are indicated in days.
+What is the project duration? 
+60 Days
+How do you determine activities that are on the critical path?
+Find the path with 0 float/slack
+Which activities, if delayed, would cause an immediate increase in the project duration? 
+ABCHLMN
+Which activities have some flexibility in terms of starting late, taking longer to complete, or ending late? What are the reasons for it? 
+DEFGJK
+What actions can you take to reduce project duration? 
+ Improve resource allocation or use overtime or additional manpower
+List all the total float (or slack) and free float for each activity in the network diagram in the table below:
+State all the differences between Total Float and Free Float for an activity.
+Total float is the amount of time an activity can be delayed without affecting the overall project completion date. Free float, however, is the amount of time an activity can be delayed without delaying the early start of its immediate successor activity.
+The following table contains activities, their duration and the relationship between activities. (Assume all finish to start dependency).
+Find the critical path and its duration in days. Provide detailed diagram.
+ABDF
+Duration: 14 days
+What is the impact to the critical path, its duration if activity D needs an additional 3 days to complete?
+New duration for D: 5 + 3 = 8 days
+Updated critical path duration: A  B  D  F = 2 + 5 + 8 + 2 = 17 days
+Impacts:
+Critical path remains the same
+Project duration increases from 14 days to 17 days
+Overall project delayed by 3 days
+
+
+--- Table 1 ---
+References: PMBOK Guide 6th Edition Part 1: 6. Project Schedule Management
+
+
+--- Table 2 ---
+Project Schedule Management Process | Process Group
+Plan Schedule Management | Planning
+2. Define Activities | Planning
+Sequence Activities | Planning
+4. Estimate Activity Durations | Planning
+5. Develop Schedule | Planning
+6. Control Schedule | Monitoring & Controlling
+
+
+--- Table 3 ---
+Relationship | Description | Example
+Finish-to-Start(FS) | The successor activity cannot start until the predecessor finishes | Testing can only start after coding is completed
+Start-to-Start(SS) | The successor activity cannot start until the predecessor starts | Editing starts once filming begins
+Finish-to-Finish(FF) | The successor activity cannot finish until the predecessor finishes | Quality checking finishes only after production is completed
+Start-to-Finish (SF) | The successor activity cannot finish until the predecessor starts | Old system shutdown can only finish after new system starts
+
+
+--- Table 4 ---
+Task Name | Total Float | Free Float | Critical?
+A | 0 | 0 | Yes
+B | 0 | 0 | Yes
+C | 0 | 0 | Yes
+D | 3 | 3 | No
+E | 1 | 1 | No
+F | 7 | 0 | No
+G | 22 | 0 | No
+H | 0 | 0 | Yes
+J | 7 | 7 | No
+K | 22 | 22 | No
+L | 0 | 0 | Yes
+M | 0 | 0 | Yes
+N | 0 | 0 | yes
+
+
+--- Table 5 ---
+Activity | Predecessor | Duration (in days)
+A | - | 2
+B | A | 5
+C | A | 3
+D | B,C | 5
+E | B | 4
+F | E,D | 2

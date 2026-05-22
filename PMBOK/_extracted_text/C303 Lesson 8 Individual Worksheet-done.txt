@@ -1,0 +1,73 @@
+Lesson 8 Individual Worksheet: Project Risk Management
+List and describe the processes related to Risk Management.
+-Plan Risk Management
+   Defines how risk management activities will be conducted for the project. 
+-Identify Risks
+Determines individual project risks and sources of overall project risk and documents their characteristics. 
+-Perform Qualitative Risk Analysis
+Prioritizes risks by assessing their probability of occurrence and impact. 
+-Perform Quantitative Risk Analysis
+Numerically analyzes the combined effect of identified risks on project objectives. 
+-Plan Risk Responses
+Develops options and actions to enhance opportunities and reduce threats. 
+-Implement Risk Responses
+Ensures agreed-upon risk response plans are executed. 
+-Monitor Risks
+Tracks identified risks, monitors residual risks, identifies new risks, and evaluates risk process effectiveness.
+State some reasons why projects have risks.
+Projects are temporary and unique, Requirements may change, External factors like weather and suppliers may affect the project. Stakeholders expectations may change during project.
+Complete the table with the Project Risk Management Processes and its Process Groups:
+Explain the difference between individual project risk and overall project risk.
+Individual project risk refers to a specific uncertain event or condition that may positively or negatively affect one or more project objectives.
+Overall project risk refers to the combined effect of all uncertainties on the entire project and its outcomes.
+What are some examples of Technical Risks in a project?
+-Software and hardware failures
+-New technology not working as expected
+- lack of technical expertise
+Explain what Stakeholder risk appetite is.
+The degree of uncertainty or level of risk that stakeholders are willing to accept in anticipation of a reward or benefit.
+
+Compare the differences between the Perform Qualitative Risk Analysis and the Perform Quantitative Risk Analysis.
+Qualitative Risk Analysis uses descriptive assessment of probability and impact, prioritizes risks, is faster and less costly, uses a probability-impact matrix and is suitable for all projects. While Quantitative risk analysis uses numerical and statistical analysis, measures overall project risk exposure, is more time-consuming and detailed, uses EMV, simulation, decision tree analysis, and is usually used for large or complex projects.
+Using example, explain the Risk Response Strategies for dealing with Threats.
+What are the Risk Response Strategies for dealing with Opportunities?
+North Poly Ltd is planning to set up a number of web servers. You are the service delivery manager of the centre which hosts the servers. The centre is expected to be running 24x7. Five risk events have been identified and Table below shows the probability of each risk event happening and the corresponding business losses:
+Calculate the Expected Monetary Value (EMV) for each risk event.
+Which risk event is the MOST important event that you want to manage? Justify your answer.
+The Data communication equipment breakdown is the most important risk to manage because it has the highest EMV of $400. This means it has the greatest expected financial impact on the project compared to the other risks.
+Identify a risk response strategy to manage the risk that you have identified in i. and describe one specific action you can use to carry out your strategy.
+Mitigate. Install redundant communication equipment and perform regular maintenance checks to reduce the probability of equipment breakdown and minimize downtime.
+
+
+--- Table 1 ---
+References: PMBOK Guide 6th Edition Part 1: 11 Project Risk Management
+
+
+
+--- Table 2 ---
+Project Risk Management Process | Process Group
+Plan Risk management | Planning
+Identify Risks | Planning
+Perform Qualitative risk analysis | Planning
+Perform Quantitative risk analysis | Planning
+Plan Risk Responses | Planning
+Implement Risk Responses | Executing
+Monitor Risks | Monitoring and controlling
+
+
+--- Table 3 ---
+Response Strategies for dealing with Threats | Examples
+Escalate | A cybersecurity threat is beyond the project manager’s authority, so it is escalated to the organization’s IT security department for handling.
+Avoid | 
+Transfer | 
+Mitigate | Backup servers and regular testing are implemented to reduce the probability and impact of server failure.
+Accept | The team accepts the possibility of minor delays and prepares a contingency reserve if the risk occurs.
+
+
+--- Table 4 ---
+Risk Event Description | Probability of Risk Event Happening | Loss of Revenue Per Day | Days for Recovery | EMV
+Power failure that affects all servers | 0.1% | $200,000 | 0.5 | 100
+Cluster of related servers breakdown | 0.3% | $50,000 | 2.0 | 300
+Data communication equipment breakdown | 2.0% | $20,000 | 1 | 400
+Electrical Fire | 0.005% | $300,000 | 5 | 75
+Cyber Security Threat – Denial of Service | 0.5% | $80,000 | 0.5 | 200

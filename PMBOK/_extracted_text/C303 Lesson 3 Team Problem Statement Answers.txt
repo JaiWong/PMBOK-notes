@@ -1,0 +1,57 @@
+Problem Statement Answers
+Delivery Cadence:
+Part 1
+Development approach:
+Part 2
+Project Scope Statement:
+Part 2
+How Everything fits together:
+Part 2:1.8-
+
+
+--- Table 1 ---
+Woodlands Campus | Woodlands Campus
+Delivery Cadence | Continuous Delivery – campus facilities and services (e.g. classrooms, WiFi, food outlets, study spaces) are available daily for students.
+Development Approach | Iterative – improvements such as upgrading facilities, adding new services, or improving infrastructure are done step by step over time.
+Project Scope Statement | To provide a safe, functional, and conducive learning environment with facilities and services that support students’ academic and campus life.
+Explain how the delivery cadence, development approach, and life cycle fit together | The Woodlands Campus operates on a continuous delivery cadence since students use the facilities every day. An iterative approach is used because upgrades and improvements are made gradually instead of all at once. Throughout the project life cycle, feedback from students and staff is collected and used to improve the campus over time, ensuring it continues to meet users’ needs.
+
+
+--- Table 2 ---
+POLITEMall | POLITEMall
+Delivery Cadence | Multiple (incremental) delivery as the platform releases new features and content in stages (initial content, before updates from the backlog), rather than all at once or continuously without clear increments.
+Development Approach | Hybrid approach (predictive + adaptive) Predictive: High-level requirements, design, and layouts were defined upfront Adaptive: Ongoing backlog, prioritization, iterative development, feedback-driven updates
+Project Scope Statement | The POLITEMall project aims to develop and enhance an online learning platform that enables students to access lesson materials, manage tasks, and collaborate interactively across devices. The project will initially deliver core functionalities based on predefined requirements and design, followed by iterative enhancements through a prioritized backlog, incorporating user feedback and evolving stakeholder needs to continuously improve the platform.
+Explain how the delivery cadence, development approach, and life cycle fit together | In the POLITEMall project, the hybrid development approach shapes how the work is carried out—starting with upfront planning (predictive) and then moving into iterative, feedback-driven updates (adaptive). This leads to a multiple (incremental) delivery cadence, where the system is released in stages, beginning with core features and followed by regular enhancements from the backlog. Together, these form a hybrid life cycle, where the project progresses from structured initial design into continuous cycles of development, testing, and deployment, allowing the platform to evolve based on user and stakeholder needs
+
+
+--- Table 3 ---
+Student Support Services | Student Support Services
+Delivery Cadence | Multiple delivery (Multiple components were gradually completed and deployed throughout the project as standalone services, improving and increasing overall support services for students)
+Development Approach | Adaptive/agile approach as each service was released in incrementally and independently, allowing the team to adjust and improve over time based on needs and feedback
+Project Scope Statement | The student support services project will be developed using an adaptive, incremental approach, where individual services is designed, built, and deployed in phases. Each iteration will deliver a fully functional service, allowing for continuous improvements and expansion of support services to be made based on evolving student needs and feedback
+Explain how the delivery cadence, development approach, and life cycle fit together | The delivery cadence is incremental, with each service delivered as a complete feature. The development approach is adaptive, allowing services to be built based on changing needs. Together, they form an iterative life cycle that delivers value step by step while expanding student support services.
+
+
+--- Table 4 ---
+RP Open House | RP Open House
+Delivery Cadence | Single Delivery – the event happens once on specific dates.
+Development Approach | Predictive – everything is planned in advance, such as schedules, booths, and programmes.
+Project Scope Statement | To organise and execute an open house event that showcases RP’s courses, facilities, and student life to prospective students and visitors.
+Explain how the delivery cadence, development approach, and life cycle fit together | RP Open House uses a single delivery cadence because it is a one-time event. A predictive approach is used since most of the planning is done upfront, including logistics and schedules. Across the project life cycle, the event is carefully planned, executed on the actual day, and then closed after it ends, ensuring everything runs smoothly.
+
+
+--- Table 5 ---
+RP Product and Service 1: RP Library Services | RP Product and Service 1: RP Library Services
+Delivery Cadence | Continuous Delivery – library services such as borrowing books, study spaces, and online resources are available daily
+Development Approach | Iterative – improvements (e.g. new systems, better study spaces, updated resources) are introduced in stages over time.
+Project Scope Statement | To provide students with access to learning resources, study environments, and digital tools that support their academic work and research needs.
+Explain how the delivery cadence, development approach, and life cycle fit together | The RP Library Service uses a continuous delivery cadence because students need access to books, study spaces, and online resources all the time. An iterative approach is used since improvements like upgrading facilities or adding new systems are done step by step instead of all at once. Throughout the project life cycle, feedback from students is collected and used to make small changes over time, so the service can keep improving and better meet students’ needs.
+
+
+--- Table 6 ---
+RP Product and Service 2: CCA Services | RP Product and Service 2: CCA Services
+Delivery Cadence | Continuous Delivery – CCA activities, training sessions, and events happen regularly throughout the semester.
+Development Approach | Adaptive – activities and programmes can change based on student interest, participation levels, and feedback.
+Project Scope Statement | To provide students with opportunities to participate in co-curricular activities that support personal development, teamwork, and interests outside of academics.
+Explain how the delivery cadence, development approach, and life cycle fit together | CCA services use a continuous delivery cadence since activities and sessions happen regularly. An adaptive approach is used because CCAs may change their activities depending on student interest and feedback. Throughout the project life cycle, feedback is collected and adjustments are made, so the activities stay engaging and relevant for students.

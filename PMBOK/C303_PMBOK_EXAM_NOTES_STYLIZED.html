@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>C303 PMBOK Exam Notes - Stylized Edition</title>
+  <meta name="description" content="Fully stylized, accessible, and printable C303 PMBOK exam notes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f4f1ea;
+      --bg-deep: #e9e4d7;
+      --ink: #1f2a2e;
+      --muted: #4e5d63;
+      --accent: #0f766e;
+      --accent-2: #d97706;
+      --line: #d6d0c3;
+      --card: #fffdf8;
+      --ok: #166534;
+      --warn: #92400e;
+      --danger: #9f1239;
+      --shadow: 0 12px 34px rgba(32, 39, 44, 0.12);
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(1000px 420px at 0% -10%, rgba(15,118,110,0.14), transparent 70%),
+        radial-gradient(900px 400px at 100% 0%, rgba(217,119,6,0.14), transparent 70%),
+        var(--bg);
+      font-family: "Space Grotesk", "Segoe UI", sans-serif;
+      line-height: 1.62;
+      scroll-behavior: smooth;
+    }
+
+    a { color: var(--accent); text-decoration-thickness: 2px; }
+    a:hover { text-decoration-thickness: 3px; }
+
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: -999px;
+      background: #fff;
+      color: #000;
+      padding: 8px 12px;
+      border-radius: 6px;
+      z-index: 1000;
+    }
+    .skip-link:focus {
+      left: 14px;
+      top: 14px;
+      border: 2px solid var(--accent);
+    }
+
+    .layout {
+      width: min(1260px, 96vw);
+      margin: 24px auto 60px;
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .toc {
+      position: sticky;
+      top: 14px;
+      background: color-mix(in srgb, var(--card) 92%, white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      max-height: calc(100vh - 28px);
+      overflow: auto;
+      padding: 16px;
+    }
+
+    .toc h2 {
+      margin: 0 0 8px;
+      font-size: 1rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .toc ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 4px;
+    }
+
+    .toc a {
+      display: block;
+      padding: 8px 10px;
+      border-radius: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      border: 1px solid transparent;
+      font-size: 0.95rem;
+    }
+
+    .toc a:hover {
+      background: #f0f7f5;
+      border-color: #b9ddd8;
+      color: #0c5e57;
+    }
+
+    .main {
+      display: grid;
+      gap: 18px;
+    }
+
+    .hero {
+      background: linear-gradient(125deg, #0f766e 0%, #115e59 52%, #164e63 100%);
+      color: #f7fdfd;
+      border-radius: calc(var(--radius) + 4px);
+      padding: clamp(18px, 3vw, 32px);
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto -90px -90px auto;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,255,255,0.22), transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.5rem, 3vw, 2.2rem);
+      line-height: 1.2;
+      font-weight: 700;
+    }
+
+    .hero p {
+      margin: 0;
+      max-width: 70ch;
+      color: #d9f4f2;
+      font-size: 1.02rem;
+    }
+
+    .tags {
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.25);
+      color: #ecfefe;
+      border-radius: 999px;
+      padding: 4px 11px;
+      font-size: 0.82rem;
+      letter-spacing: 0.01em;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: clamp(16px, 2vw, 22px);
+    }
+
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: clamp(1.18rem, 2.2vw, 1.55rem);
+      line-height: 1.25;
+    }
+
+    .card h3 {
+      margin: 16px 0 6px;
+      font-size: 1.03rem;
+      color: #103f4f;
+    }
+
+    .lede {
+      color: var(--muted);
+      margin-top: 0;
+    }
+
+    ul, ol {
+      margin-top: 8px;
+      margin-bottom: 8px;
+      padding-left: 1.2rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .pill-note {
+      background: #fbf7ee;
+      border: 1px solid #e9dec8;
+      border-left: 6px solid var(--accent-2);
+      padding: 10px 12px;
+      border-radius: 11px;
+      margin-top: 10px;
+    }
+
+    .formula {
+      font-family: "JetBrains Mono", Consolas, monospace;
+      background: #eef7f6;
+      border: 1px dashed #9fd0ca;
+      color: #0f5e56;
+      padding: 10px 12px;
+      border-radius: 10px;
+      display: inline-block;
+      margin-top: 6px;
+      font-size: 0.95rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 0.96rem;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    th, td {
+      border-bottom: 1px solid #e3ddd1;
+      text-align: left;
+      padding: 10px;
+      vertical-align: top;
+    }
+
+    th {
+      background: #f2f6f6;
+      color: #1a4640;
+      font-weight: 600;
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    .checklist li::marker { color: var(--accent); }
+
+    .danger li::marker { color: var(--danger); }
+
+    .mini {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .top-btn {
+      position: fixed;
+      right: 20px;
+      bottom: 16px;
+      border: none;
+      border-radius: 999px;
+      background: var(--accent);
+      color: white;
+      padding: 10px 14px;
+      font-weight: 600;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+    }
+
+    .top-btn:hover { background: #0b615a; }
+
+    @media (max-width: 980px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+
+      .toc {
+        position: static;
+        max-height: none;
+      }
+
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media print {
+      body {
+        background: white;
+      }
+
+      .layout {
+        width: 100%;
+        margin: 0;
+        display: block;
+      }
+
+      .toc, .top-btn {
+        display: none;
+      }
+
+      .hero, .card {
+        box-shadow: none;
+        border: 1px solid #ccc;
+        break-inside: avoid;
+      }
+
+      .hero {
+        color: #000;
+        background: #f4f4f4;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#content" class="skip-link">Skip to content</a>
+
+  <div class="layout">
+    <aside class="toc" aria-label="Table of contents">
+      <h2>Quick Nav</h2>
+      <ul>
+        <li><a href="#core">1. First Principles</a></li>
+        <li><a href="#pmbok6">2. PMBOK 6</a></li>
+        <li><a href="#pmbok7">3. PMBOK 7</a></li>
+        <li><a href="#delivery">4. Delivery + Cadence</a></li>
+        <li><a href="#scope">5. Scope Management</a></li>
+        <li><a href="#risk">6. Risk Management</a></li>
+        <li><a href="#schedule">7. Schedule + CPM</a></li>
+        <li><a href="#stakeholders">8. Roles + Stakeholders</a></li>
+        <li><a href="#revision">9. Fast Revision</a></li>
+        <li><a href="#prompts">10. Exam Prompts</a></li>
+        <li><a href="#memory">11. Mnemonics</a></li>
+        <li><a href="#cram">12. 1-Day Plan</a></li>
+        <li><a href="#reliability">13. Reliability Notes</a></li>
+        <li><a href="#checklist">14. Final Checklist</a></li>
+      </ul>
+      <p class="mini">Tip: Use browser print for a clean hardcopy.</p>
+    </aside>
+
+    <main id="content" class="main">
+      <section class="hero">
+        <h1>C303 IT Project Management: Stylized Master Exam Notes</h1>
+        <p>Built from all provided lesson decks, completed worksheets, team problem statements, and PMBOK 6/7 guide content. This page is optimized for fast revision, deep understanding, and exam answer framing.</p>
+        <div class="tags" aria-label="Source tags">
+          <span class="tag">Lesson 1,3,5,7,9 PDFs</span>
+          <span class="tag">Lesson 2,4,6,8,10 Worksheets</span>
+          <span class="tag">Team Problem Statements</span>
+          <span class="tag">PMBOK 6 + 7</span>
+        </div>
+      </section>
+
+      <section id="core" class="card">
+        <h2>1) First-Principles Core (Must Know)</h2>
+        <h3>What is a project?</h3>
+        <p>A project is a temporary endeavor to create a unique product, service, or result.</p>
+
+        <div class="grid-2">
+          <div>
+            <h3>Project</h3>
+            <ul>
+              <li>Temporary effort</li>
+              <li>Unique output</li>
+              <li>Clear start and end</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Operations</h3>
+            <ul>
+              <li>Ongoing and repetitive</li>
+              <li>Business-as-usual</li>
+              <li>No fixed one-time objective</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3>Why project management matters</h3>
+        <p class="lede">It applies knowledge, skills, tools, and techniques to meet requirements. Without it, failures commonly include missed deadlines, overruns, rework, scope creep, and stakeholder dissatisfaction.</p>
+
+        <h3>Triple Constraint (plus quality)</h3>
+        <ul>
+          <li>Scope: what is delivered</li>
+          <li>Schedule: when it is delivered</li>
+          <li>Cost: budget required</li>
+          <li>Quality is shaped by the trade-off among the three</li>
+        </ul>
+        <div class="pill-note">If one constraint changes, at least one other usually changes.</div>
+      </section>
+
+      <section id="pmbok6" class="card">
+        <h2>2) PMBOK 6 Framework Essentials</h2>
+        <h3>5 Process Groups</h3>
+        <ol>
+          <li>Initiating</li>
+          <li>Planning</li>
+          <li>Executing</li>
+          <li>Monitoring and Controlling</li>
+          <li>Closing</li>
+        </ol>
+        <p class="pill-note">Process Groups are not SDLC phases; they can recur within project phases.</p>
+
+        <h3>10 Knowledge Areas</h3>
+        <ol>
+          <li>Integration</li>
+          <li>Scope</li>
+          <li>Schedule</li>
+          <li>Cost</li>
+          <li>Quality</li>
+          <li>Resource</li>
+          <li>Communications</li>
+          <li>Risk</li>
+          <li>Procurement</li>
+          <li>Stakeholder</li>
+        </ol>
+
+        <h3>Key definitions</h3>
+        <ul>
+          <li>Stakeholder: any party that can affect or be affected by the project.</li>
+          <li>Program: related projects managed together for extra benefits.</li>
+          <li>Portfolio: projects/programs/operations grouped to meet strategy.</li>
+        </ul>
+      </section>
+
+      <section id="pmbok7" class="card">
+        <h2>3) PMBOK 7 Shift (High Exam Value)</h2>
+        <p class="lede">PMBOK 7 emphasizes principles, performance domains, value delivery, and tailoring.</p>
+
+        <h3>12 Principles</h3>
+        <ol>
+          <li>Stewardship</li>
+          <li>Collaborative team environment</li>
+          <li>Effective stakeholder engagement</li>
+          <li>Focus on value</li>
+          <li>System interactions</li>
+          <li>Leadership behaviors</li>
+          <li>Tailor based on context</li>
+          <li>Build quality into process and deliverables</li>
+          <li>Navigate complexity</li>
+          <li>Optimize risk responses</li>
+          <li>Adaptability and resiliency</li>
+          <li>Enable change</li>
+        </ol>
+
+        <h3>8 Performance Domains</h3>
+        <ol>
+          <li>Stakeholders</li>
+          <li>Team</li>
+          <li>Development Approach and Life Cycle</li>
+          <li>Planning</li>
+          <li>Project Work</li>
+          <li>Delivery</li>
+          <li>Measurement</li>
+          <li>Uncertainty</li>
+        </ol>
+      </section>
+
+      <section id="delivery" class="card">
+        <h2>4) Delivery Approaches + Cadence</h2>
+
+        <h3>Approaches</h3>
+        <ul>
+          <li>Predictive: stable requirements, strong upfront planning.</li>
+          <li>Adaptive: changing requirements, short feedback cycles.</li>
+          <li>Hybrid: practical mix of predictive and adaptive.</li>
+        </ul>
+
+        <h3>Delivery Cadence</h3>
+        <ul>
+          <li>Single delivery</li>
+          <li>Multiple deliveries</li>
+          <li>Periodic deliveries</li>
+          <li>Continuous delivery</li>
+        </ul>
+
+        <h3>Selection factors</h3>
+        <ul>
+          <li>Innovation level and requirement certainty</li>
+          <li>Scope stability and ease of change</li>
+          <li>Risk, safety, regulation, and stakeholder dynamics</li>
+          <li>Funding constraints and schedule pressure</li>
+          <li>Team capability and culture</li>
+        </ul>
+
+        <h3>Case examples from your worksheets</h3>
+        <ul>
+          <li>RP Open House: predictive + single delivery</li>
+          <li>POLITEMall: hybrid + multiple incremental delivery</li>
+          <li>CCA services: adaptive + continuous delivery</li>
+          <li>Library services: iterative improvements + continuous service</li>
+        </ul>
+      </section>
+
+      <section id="scope" class="card">
+        <h2>5) Scope Management (Lesson 5/6 Core)</h2>
+        <h3>Purpose</h3>
+        <p>Include all required work and only required work.</p>
+
+        <h3>6 Scope Management Processes</h3>
+        <ol>
+          <li>Plan Scope Management</li>
+          <li>Collect Requirements</li>
+          <li>Define Scope</li>
+          <li>Create WBS</li>
+          <li>Validate Scope</li>
+          <li>Control Scope</li>
+        </ol>
+
+        <h3>Requirement data-gathering techniques</h3>
+        <ul>
+          <li>Brainstorming</li>
+          <li>Interviews</li>
+          <li>Focus groups</li>
+          <li>Questionnaires/surveys</li>
+          <li>Benchmarking</li>
+          <li>Expert judgment</li>
+        </ul>
+
+        <h3>Charter vs Scope Statement</h3>
+        <ul>
+          <li>Project Charter: high-level authorization and objectives.</li>
+          <li>Project Scope Statement: detailed boundaries, deliverables, assumptions, constraints, acceptance details.</li>
+        </ul>
+
+        <h3>WBS essentials</h3>
+        <ul>
+          <li>Deliverable naming: noun (example: Test Report)</li>
+          <li>Activity naming: verb + noun (example: Conduct UAT)</li>
+          <li>Milestone naming: past event (example: UAT Completed)</li>
+        </ul>
+
+        <h3>Scope creep</h3>
+        <p>Uncontrolled expansion of scope without time/cost/resource adjustment.</p>
+        <ul>
+          <li>Cause: direct informal requests to technical team</li>
+          <li>Cause: over-promising before impact analysis</li>
+          <li>Cause: weak change governance</li>
+        </ul>
+        <div class="pill-note">Control flow: request -> impact/value analysis -> formal approval -> baseline update.</div>
+      </section>
+
+      <section id="risk" class="card">
+        <h2>6) Risk Management (Lesson 7/8 Core)</h2>
+
+        <h3>Risk definition</h3>
+        <p>Uncertain event/condition that can positively or negatively impact objectives.</p>
+        <ul>
+          <li>Threat = negative risk</li>
+          <li>Opportunity = positive risk</li>
+        </ul>
+
+        <h3>Individual vs Overall Risk</h3>
+        <ul>
+          <li>Individual risk: specific uncertain event.</li>
+          <li>Overall risk: aggregate uncertainty exposure across the project.</li>
+        </ul>
+
+        <h3>7 Risk Processes</h3>
+        <ol>
+          <li>Plan Risk Management</li>
+          <li>Identify Risks</li>
+          <li>Perform Qualitative Risk Analysis</li>
+          <li>Perform Quantitative Risk Analysis</li>
+          <li>Plan Risk Responses</li>
+          <li>Implement Risk Responses</li>
+          <li>Monitor Risks</li>
+        </ol>
+
+        <h3>Qualitative vs Quantitative</h3>
+        <ul>
+          <li>Qualitative: matrix-based prioritization, faster.</li>
+          <li>Quantitative: numeric impact analysis on objectives.</li>
+        </ul>
+
+        <h3>EMV</h3>
+        <p class="formula">EMV = Probability × Impact</p>
+        <p>Your worksheet anchor: data communication equipment breakdown had the highest EMV (400), so mitigation was selected.</p>
+
+        <div class="grid-2">
+          <div>
+            <h3>Threat strategies</h3>
+            <ul>
+              <li>Escalate</li>
+              <li>Avoid</li>
+              <li>Transfer</li>
+              <li>Mitigate</li>
+              <li>Accept</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Opportunity strategies</h3>
+            <ul>
+              <li>Escalate</li>
+              <li>Exploit</li>
+              <li>Share</li>
+              <li>Enhance</li>
+              <li>Accept</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="schedule" class="card">
+        <h2>7) Schedule Management + CPM (Lesson 9/10 Core)</h2>
+
+        <h3>6 Schedule Processes</h3>
+        <ol>
+          <li>Plan Schedule Management</li>
+          <li>Define Activities</li>
+          <li>Sequence Activities</li>
+          <li>Estimate Activity Durations</li>
+          <li>Develop Schedule</li>
+          <li>Control Schedule</li>
+        </ol>
+
+        <h3>PDM dependency types</h3>
+        <ul>
+          <li>FS: Finish-to-Start</li>
+          <li>SS: Start-to-Start</li>
+          <li>FF: Finish-to-Finish</li>
+          <li>SF: Start-to-Finish</li>
+        </ul>
+
+        <h3>Lead vs Lag</h3>
+        <ul>
+          <li>Lead: successor starts early (overlap), shown as negative (example: FS-3d).</li>
+          <li>Lag: waiting period, shown as positive (example: FS+2d).</li>
+        </ul>
+
+        <h3>CPM terminology and formulas</h3>
+        <ul>
+          <li>ES, EF, LS, LF</li>
+          <li>Total Float = LS - ES or LF - EF</li>
+          <li>Free Float = ES(successor) - EF(current)</li>
+        </ul>
+
+        <p class="pill-note">Critical path is the longest-duration path with zero total float. Delays on critical activities immediately delay the project end date.</p>
+
+        <h3>CPM steps</h3>
+        <ol>
+          <li>List activities and durations</li>
+          <li>Define dependencies</li>
+          <li>Draw network</li>
+          <li>Forward pass</li>
+          <li>Backward pass</li>
+          <li>Compute float</li>
+          <li>Identify zero-float path</li>
+        </ol>
+      </section>
+
+      <section id="stakeholders" class="card">
+        <h2>8) Stakeholders, Roles, and Governance</h2>
+        <h3>Key roles</h3>
+        <ul>
+          <li>Project Sponsor: funding, approvals, strategic alignment.</li>
+          <li>Project Manager: planning, coordination, communication, control.</li>
+          <li>Team/functional leads: produce deliverables and execution decisions.</li>
+        </ul>
+
+        <h3>Internal stakeholders</h3>
+        <p>Sponsor, PMO, team members, resource managers, steering committee.</p>
+
+        <h3>External stakeholders</h3>
+        <p>Customers, end users, suppliers, regulators, competitors.</p>
+
+        <p class="pill-note">Poor stakeholder engagement is a direct path to rework, delay, and dissatisfaction.</p>
+      </section>
+
+      <section id="revision" class="card">
+        <h2>9) Fast Revision Tables</h2>
+        <h3>Predictive vs Adaptive vs Hybrid</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Approach</th>
+              <th>Best Fit</th>
+              <th>Strength</th>
+              <th>Risk/Weakness</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Predictive</td>
+              <td>Stable requirements</td>
+              <td>Strong baseline control</td>
+              <td>Low flexibility</td>
+            </tr>
+            <tr>
+              <td>Adaptive</td>
+              <td>Changing requirements</td>
+              <td>Fast adaptation</td>
+              <td>Harder time/cost control</td>
+            </tr>
+            <tr>
+              <td>Hybrid</td>
+              <td>Mixed certainty</td>
+              <td>Balance of control + flexibility</td>
+              <td>Needs strong governance</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>Scope creep prevention checklist</h3>
+        <ul class="checklist">
+          <li>Scope baseline documented</li>
+          <li>Change request template used</li>
+          <li>Value-impact analysis performed</li>
+          <li>Formal approval by sponsor/CCB</li>
+          <li>Baselines updated and communicated</li>
+        </ul>
+
+        <h3>Critical path quick check</h3>
+        <ul class="checklist">
+          <li>Zero-float activities monitored tightly</li>
+          <li>Near-critical paths reviewed (low float)</li>
+          <li>Recalculate after duration/dependency changes</li>
+        </ul>
+      </section>
+
+      <section id="prompts" class="card">
+        <h2>10) High-Probability Exam Prompts (Answer Frames)</h2>
+        <h3>Prompt 1: Project vs Operations</h3>
+        <ul>
+          <li>Define project (temporary + unique).</li>
+          <li>Define operations (ongoing + repetitive).</li>
+          <li>Give one practical example each.</li>
+        </ul>
+
+        <h3>Prompt 2: Scope creep and controls</h3>
+        <ul>
+          <li>Define scope creep.</li>
+          <li>Give two causes.</li>
+          <li>Explain control flow and formal approval.</li>
+        </ul>
+
+        <h3>Prompt 3: Qualitative vs Quantitative risk analysis</h3>
+        <ul>
+          <li>Qualitative: matrix prioritization.</li>
+          <li>Quantitative: numeric effect, include EMV example.</li>
+          <li>State use conditions for each.</li>
+        </ul>
+
+        <h3>Prompt 4: CPM and critical path implications</h3>
+        <ul>
+          <li>Critical path is longest-duration zero-float path.</li>
+          <li>Mention forward/backward pass + float.</li>
+          <li>Explain critical vs non-critical delay impact.</li>
+        </ul>
+
+        <h3>Prompt 5: Predictive vs Adaptive vs Hybrid</h3>
+        <ul>
+          <li>Define each in one line.</li>
+          <li>State best-fit context.</li>
+          <li>Give one trade-off each.</li>
+        </ul>
+      </section>
+
+      <section id="memory" class="card">
+        <h2>11) Personalized Memory Aids</h2>
+        <ul>
+          <li><strong>Process Groups:</strong> IPEC-C</li>
+          <li><strong>Scope Processes:</strong> PCD-CVC</li>
+          <li><strong>Threat responses:</strong> EATMA</li>
+          <li><strong>Opportunity responses:</strong> ESEHA</li>
+          <li><strong>Schedule Processes:</strong> PDSEDC</li>
+        </ul>
+      </section>
+
+      <section id="cram" class="card">
+        <h2>12) 1-Day Exam Cram Plan</h2>
+        <ol>
+          <li><strong>Block 1 (60 min):</strong> definitions + PMBOK framework lists.</li>
+          <li><strong>Block 2 (60 min):</strong> scope, WBS, scope creep controls.</li>
+          <li><strong>Block 3 (60 min):</strong> risk processes, strategies, EMV.</li>
+          <li><strong>Block 4 (60 min):</strong> dependencies, lead/lag, CPM, float.</li>
+          <li><strong>Last 30 min:</strong> only fast revision tables and model frames.</li>
+        </ol>
+      </section>
+
+      <section id="reliability" class="card">
+        <h2>13) Reliability Notes (Common Pitfalls to Avoid)</h2>
+        <ul class="danger">
+          <li>Do not confuse process groups with project phases.</li>
+          <li>Do not call critical path the shortest path (it is the longest-duration path).</li>
+          <li>Do not treat milestones as deliverables.</li>
+          <li>Do not implement scope changes informally.</li>
+          <li>Do not ignore opportunities when discussing risk.</li>
+          <li>For EMV, use decimal probability values.</li>
+        </ul>
+      </section>
+
+      <section id="checklist" class="card">
+        <h2>14) Final 2-Minute Pre-Exam Checklist</h2>
+        <ul class="checklist">
+          <li>I can clearly explain project vs operations.</li>
+          <li>I can list 5 process groups and 10 knowledge areas.</li>
+          <li>I can compare predictive/adaptive/hybrid approaches.</li>
+          <li>I can define scope creep and formal change control.</li>
+          <li>I can list risk processes and threat strategies.</li>
+          <li>I can compute EMV quickly.</li>
+          <li>I can identify critical path and apply float formulas.</li>
+        </ul>
+        <p class="pill-note"><strong>Rule:</strong> If all seven are true, you are exam-ready.</p>
+      </section>
+    </main>
+  </div>
+
+  <button class="top-btn" onclick="window.scrollTo({ top: 0, behavior: 'smooth' });" aria-label="Back to top">Top</button>
+</body>
+</html>

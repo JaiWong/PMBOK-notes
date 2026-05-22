@@ -1,0 +1,54 @@
+Lesson 4 Worksheet
+Section A: Projects and Project Management
+What makes a project not the same as routine work?
+A project is temporary and has a specific goal to achieve, while routine work is ongoing and repeated regularly. Projects have a clear start and end, but routine work continues as part of daily operations.
+Why is it important for a project to have a set start and finish?
+It helps the team stay focused on completing the goal within a specific time. It also makes planning, budgeting, and measuring success easier.
+What is project management used for?
+Project management is used to plan, organize, and control resources so that project goals can be completed successfully. It helps ensure the project is finished on time, within budget, and meets requirements.
+Why is it important to manage time, cost, and scope in a project?
+These three factors affect the success of the project. If one changes, the others are usually affected too, so they must be balanced carefully.
+How does project management help with handling risks?
+It helps identify possible problems early, such as delays or budget issues. This allows the team to prepare solutions before the problems become serious.
+Section B: Projects, Programs, and Portfolios
+What is the difference between a project and a program?
+A project is a single temporary effort to create a product or service, while a program is a group of related projects managed together to achieve a bigger goal.
+How does a portfolio differ from a program in terms of management?
+A portfolio includes projects and programs that may not be related but are grouped to support business goals. A program focuses on related projects, while a portfolio focuses on overall strategy and priorities.
+Why is it important for organizations to manage projects, programs, and portfolios differently?
+Each one has a different purpose. Managing them differently helps organizations use resources better, achieve strategic goals, and improve decision-making.
+Section C: Stakeholders
+What does a project manager do in an IT project?
+The project manager plans the project, assigns tasks, manages the team, tracks progress, and solves problems. They make sure the IT project meets its goals and deadlines.
+How does a project sponsor help a project?
+The project sponsor provides support, funding, and approval for important decisions. They help remove major obstacles and ensure the project aligns with business goals.
+How can stakeholders affect a project's success?
+Stakeholders can influence decisions, provide resources, and give feedback. Their support is important because poor communication or disagreement can cause project failure.
+Section D: Triple Constraints
+What are the three main constraints in project management known as the Triple Constraints?
+The three main constraints are time, cost, and scope. Time refers to the schedule, cost refers to the budget, and scope refers to the work that must be completed.
+How do changes in one of the Triple Constraints (time, cost, scope) affect the other two?
+If scope increases, more time and cost may be needed. If the deadline is shorter, the project may need more money or reduced scope. All three are connected.
+Section E: Delivery Approaches
+What is a predictive approach in project delivery?
+A predictive approach means the project is planned fully at the beginning, with clear steps and requirements. It works best when the project goals are stable and changes are minimal.
+How does an adaptive approach handle changes in a project?
+An adaptive approach allows changes throughout the project. It uses short cycles and regular feedback so the team can adjust quickly when needs change.
+What is a hybrid project delivery method?
+A hybrid method combines both predictive and adaptive approaches. Some parts are planned in detail, while other parts remain flexible for changes.
+What are the good and bad points of predictive and adaptive approaches?
+Predictive is good for clear planning and control, but it is less flexible when changes happen. Adaptive is good for handling change and customer feedback, but it can be harder to control budget and schedule.
+When might a project manager switch from predictive to adaptive?
+They might switch when project requirements become unclear or change often. This helps the team respond faster and improve results based on feedback.
+
+
+--- Table 1 ---
+References: PMBOK Guide 6th Edition Part 1: 1.2.1 Projects PMBOK Guide 6th Edition Part 1: 3.2 Definition of a Project Manager PMBOK Guide 6th Edition Part 2: 1.5 The Project Life Cycle PMBOK Guide 6th Edition Part 2: 1.6 Projects Stakeholders PMBOK Guide 6th Edition Part 2: 1.8 Project Management Knowledge Areas PMBOK Guide 6th Edition Part 2: 1.9 Project Management Process Groups
+
+
+--- Table 2 ---
+References: PMBOK Guide 6th Edition Part 1: 1.2.2 The Importance of Project Management PMBOK Guide 6th Edition Part 1: 1.2.3 Relationship of Project, Program, Portfolio, and Operations Management
+
+
+--- Table 3 ---
+References: PMBOK Guide 6th Edition Part 2: 1.5 The Project Life Cycle PMBOK Guide 7th Edition: 2.3 Development Approach and Life Cycle Performance Domain

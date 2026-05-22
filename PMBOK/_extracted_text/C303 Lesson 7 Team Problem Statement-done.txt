@@ -1,0 +1,35 @@
+Team Problem Statement
+Risk: Heavy rain disrupts outdoor campfire activities. 
+Assumption: The campfire and games are planned outdoors and weather will remain clear
+Type: Threat 
+Risk Response strategy: Mitigate
+Response Explanation: Prepare indoor backup activities such as team bonding games in classrooms or halls to reduce the impact of bad weather.
+Risk: Students may get injured during physical activities
+Assumption: Students will follow safety instructions properly
+Type: Threat 
+Risk Response strategy: Mitigate
+Response Explanation: Conduct safety briefings, assign facilitators to supervise activities, and avoid overly dangerous activities to reduce injuries.
+Risk: Food supplier delivers meals late
+Assumption: Food vendors will arrive according to schedule
+Type: Threat
+Risk Response strategy: Transfer
+Response Explanation: Use a professional catering company with service agreements and penalties for late delivery.
+Risk: Low student participation during activities
+Assumption: Students are assumed to actively join camp activities
+Type: Threat
+Risk Response strategy: Mitigate
+Response Explanation: Plan engaging activities, provide incentives, and assign group leaders to encourage participation.
+Risk: Strong teamwork among campers improves camp atmosphere
+Assumption: Students are willing to cooperate and socialize
+Type: Opportunity
+Risk Response strategy: Enhance
+Response Explanation: Include more team-building games and leadership activities to increase positive interaction among students.
+Risk: Camp receives positive feedback from juniors
+Assumption: Activities are meaningful and enjoyable
+Type: Opportunity
+Risk Response strategy: Exploit
+Response Explanation: Capture photos/videos and conduct well-organized activities to maximize the success and reputation of the camp.
+
+
+--- Table 1 ---
+Your team has started planning a one-night school camp for your juniors in Republic Polytechnic. This week you have learnt that Project Risk Management includes the processes of conducting risk management planning, identification, analysis, response planning, response implementation, and monitoring risk on a project. You now want to explore the use of Project Risk Management processes to “increase the probability and/or impact of positive risks and to decrease the probability and/or impact of negative risks, in order to optimize the chances of project success”. Problem: Using the Tools and Techniques from these processes, identify at least 5 risks and the assumptions (e.g. about the activities of the camp). Explain how the Risk Response Strategies can be used to deal with the identified Threats or Opportunities.

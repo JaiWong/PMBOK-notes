@@ -1,0 +1,365 @@
+--- Page 1 ---
+C303 IT Project Management
+Lesson 7
+
+
+
+--- Page 2 ---
+Learning Outcomes
+▪ State the processes related to risk management
+▪ Explain the types of project risks, including Individual and Overall Project risk
+▪ Explain risk response strategies, such as risk mitigation and acceptance
+▪ Evaluate and prioritise risks using suitable risk assessment methods
+▪ Recommend suitable risk response strategies
+2
+
+
+--- Page 3 ---
+Planning Process Group
+The Planning Process Group consists of 
+those processes that establish the total scope 
+of the effort, define and refine the objectives, 
+and develop the course of action required to 
+attain those objectives.
+3
+Read Details in PMBOK Guide 6th Edition Part 2: 3 Planning Process Group
+
+
+
+--- Page 4 ---
+Project Risk Management
+Project Risk Management includes the processes of conducting risk management planning, 
+identification, analysis, response planning, response implementation, and monitoring risk on 
+a project.
+The objectives of project risk management are to increase the probability and/or impact of 
+positive risks and to decrease the probability and/or impact of negative risks, in order to 
+optimize the chances of project success.
+The Project Risk Management processes are:
+▪ Plan Risk Management
+▪ Identify Risks
+▪ Perform Qualitative Risk Analysis
+▪ Perform Quantitative Risk Analysis
+4
+▪ Plan Risk Responses
+▪ Implement Risk Responses
+(Executing Process Group)
+▪ Monitor Risks
+(Monitoring & Controlling  Process Group)
+Read Details in PMBOK Guide 6th Edition Part 1: 11 Project Risk Management
+
+
+--- Page 5 ---
+What is a Risk?
+▪All projects are RISKY 
+o Varying degrees of complexity
+o Constraints and Assumptions
+o Stakeholder expectations that may conflict or change
+▪RISK is:
+o An uncertain event or condition that, if occurs, has a positive or 
+negative effect on one or more project objectives such as scope, 
+schedule, cost, and quality.
+o Risks that have positive effects are also known as opportunities.
+5
+
+
+
+--- Page 6 ---
+Levels of Risk
+Risk exists at two levels within every project.
+Project Risk Management processes address both levels of risk in projects, and these are 
+defined as follows:
+▪ Individual project risk is an uncertain event or condition that, if it occurs, has a positive or 
+negative effect on one or more project objectives.
+▪ Overall project risk is the effect of uncertainty on the project as a whole, arising from all 
+sources of uncertainty including individual risks, representing the exposure of 
+stakeholders to the implications of variations in project outcome, both positive and 
+negative.
+6
+
+
+--- Page 7 ---
+Individual vs Overall Project Risk
+7
+Individual Project Risk Overall Project Risk
+The project manager is accountable for the 
+delivery of project objectives, and therefore 
+needs to be aware of any risks that could 
+affect that delivery, either positively or 
+negatively. His or her scope of interest is 
+focused on specific sources of uncertainty 
+within the project. These sources are likely to 
+be particular future events or sets of 
+circumstances or conditions that are 
+uncertain to a greater or lesser extent, and 
+that would have some degree of impact on the 
+project if they occurred. The project manager 
+asks, “What are the risks in my 
+project?” and the answer is usually recorded 
+in a risk register or similar document.
+The project sponsor, on the other hand, is 
+interested in risk at a different level. He or 
+she is less interested in specific risks within 
+the project, and more in the overall picture. 
+The question is, “How risky is my 
+project?” and the answer does not usually 
+come from a risk register. Instead of wanting 
+to know about specific risks, the project 
+sponsor is concerned about the overall 
+riskiness of the project. This represents his 
+or her exposure to the effects of uncertainty 
+across the project as a whole.
+
+
+--- Page 8 ---
+Project Risk Management
+Project Risk Management includes the processes of conducting risk management planning, 
+identification, analysis, response planning, response implementation, and monitoring risk on 
+a project.
+The objectives of project risk management are to increase the probability and/or impact of 
+positive risks and to decrease the probability and/or impact of negative risks, in order to 
+optimize the chances of project success.
+8
+Read Details in PMBOK Guide 6th Edition Part 1: 11 Project Risk Management
+
+
+--- Page 9 ---
+Project Risk Management
+▪ Plan Risk Management
+Define how to conduct risk management activities for a project
+▪ Identify Risks
+Determine which risks may affect the project and document their characteristics
+▪ Perform Qualitative Risk Analysis
+Prioritise risks for further analysis or action by assessing and combining their probability of occurrence and impact
+▪ Perform Quantitative Risk Analysis
+Numerically analyse the effect of identified risks on overall project objectives
+▪ Plan Risk Responses
+Develop options and actions to enhance opportunities and to reduce threats to project objectives
+▪ Implement Risk Responses
+The process of implementing agreed-upon risk response plans
+▪ Monitor Risks
+Monitor the implementation of agreed upon risk response plans, track identified risks, monitor residual risks, identify 
+and analyse new risks, and evaluate risk processes effectiveness throughout the project
+9
+
+
+--- Page 10 ---
+Plan Risk Management: Risk Categories
+Provide a means for grouping individual project risks. 
+A common way to structure risk categories is with a 
+risk breakdown structure (RBS), which is a 
+hierarchical representation of potential sources of risk.
+10
+
+
+
+--- Page 11 ---
+Plan Risk Management: Stakeholder Risk Appetite
+▪ The risk appetites of key stakeholders on the project are recorded in the risk 
+management plan, as they inform the details of the Plan Risk Management process.
+▪ In particular, stakeholder risk appetite should be expressed as measurable risk 
+thresholds around each project objective.
+▪ These thresholds will determine the acceptable level of overall project risk exposure, 
+and they are also used to inform the definitions of probability and impacts to be used 
+when assessing and prioritizing individual project risks.
+11
+
+
+--- Page 12 ---
+Plan Risk Management: Probability And Impact Matrix
+▪ Opportunities and threats are represented in a common probability and impact matrix 
+using positive definitions of impact for opportunities and negative impact definitions for 
+threats.
+▪ Descriptive terms (such as very high, high, medium, low, and very low) or numeric 
+values can be used for probability and impact.
+▪ Where numeric values are used, these can be multiplied to give a probability-impact 
+score for each risk, which allows the relative priority of individual risks to be evaluated 
+within each priority level.
+12
+
+
+
+--- Page 13 ---
+Identify Risks: Tools and Techniques
+Where to look for potential risks in your projects?
+▪ You can’t always depend on all the resources you 
+were promised – e.g.. people, equipment, rooms, 
+etc.
+▪ “When you assume…” – your assumptions may 
+become false and it can turn into a risk
+▪ The Critical path is full of risks – activities with No 
+float
+▪ Look outside your project – e.g. new laws, new 
+standards, new products, etc.
+13
+Read Details in PMBOK Guide 6th Edition Part 1: 11.2 Identify Risks
+
+
+
+--- Page 14 ---
+Perform Qualitative Risk Analysis
+Perform Qualitative Risk Analysis is the process of 
+prioritising individual project risks for further analysis 
+or action by assessing their probability of occurrence 
+and impact as well as other characteristics. 
+▪ Probability/Likelihood and Impact matrix
+A table (see right) where all the risks are plotted 
+according to the values assigned.
+Probability of each risk and impact can be categorized 
+from High, Medium, Low
+▪ Impact
+Can be Revenue, Cost, Schedule, Scope,  no of 
+affected customers etc.
+14
+Read Details in PMBOK Guide 6th Edition Part 1: 11.3 Perform Qualitative Risk Analysis
+Example of a Probability and  Impact Matrix
+
+
+--- Page 15 ---
+Perform Quantitative Risk Analysis
+Perform Quantitative Risk Analysis is the process of numerically analyzing the combined 
+effect of identified individual project risks and other sources of uncertainty on overall project 
+objectives
+Expected Monetary Value (EMV) analysis is a statistical concept that calculates the average 
+outcome when the future includes scenarios that may or may not happen (i.e., analysis 
+under uncertainty).
+▪ Steps
+1. Determine the probability of the risk event happening based on historical data, expert 
+opinion, statistical data
+2. Determine the impact risk event (negative if it results in a loss, positive if it results in an 
+opportunity)
+3. Calculate Expected Monetary Value (EMV) as
+15
+EMV = Probability of event x Impact
+Read Details in PMBOK Guide 6th Edition Part 1: 11.4 Perform Quantitative Risk Analysis
+
+
+--- Page 16 ---
+Plan Risk Responses: Strategies
+Plan Risk Responses is the process of developing 
+options, selecting strategies, and agreeing on 
+actions to address overall project risk exposure, as 
+well as to treat individual project risks.
+▪ Strategies for Threats
+▪ Strategies for Opportunities
+16
+Read Details in PMBOK Guide 6th Edition Part 1: 11.5 Plan Risk Responses
+
+
+
+--- Page 17 ---
+Plan Risk Responses: Strategies for Threats
+17
+Escalate Threat is outside the scope of the project or exceed the project 
+manager authority. Escalated to relevant party in organization
+Avoid Usually requires changing the project management plans or 
+project approach (e.g. switch from unfamiliar technology to 
+proven technology)
+Transfer Give the responsibility for managing the risk or financial impact 
+to someone who is better to manage it. Normally involves a 
+“premium” to the other party taking the risk (e.g. transfer the 
+work to a subcontractor)
+Mitigate Reduce the probability and/or the impact of the risk occurring 
+(e.g. invest and install a UPS for home computers)
+Accept Do nothing, hope for the best
+
+
+--- Page 18 ---
+Plan Risk Responses: Strategies for Threats
+18
+1) Avoid
+The best thing that
+you can do with a
+risk is avoid it—if
+you can prevent it
+from happening,
+it definitely won’t
+hurt your project
+The easiest way to 
+avoid this risk is to walk 
+away from the cliff… 
+but that may not be an 
+option on this project
+If your project requires that you stand on the edge of a cliff…
+2) Mitigate
+If you can’t avoid the
+risk, you can mitigate it. 
+This means taking some 
+sort of action that will 
+cause it to do as little 
+damage to your project 
+as possible.
+
+
+--- Page 19 ---
+Plan Risk Responses: Strategies for Threats
+19
+If your project requires that you stand on the edge of a cliff…
+3) Transfer
+One effective way 
+to deal with a risk 
+is to pay someone 
+else to accept it for 
+you. The most
+common way to do 
+this is to buy 
+insurance.
+If you can’t avoid the risk, and there’s 
+nothing you can do to reduce its impact, 
+then accepting it is your only choice.
+4) Accept
+When you can’t avoid, mitigate, or transfer a 
+risk, then you have to accept it. But even 
+when you accept a risk, at least you’ve 
+looked at the alternatives and you know 
+what will happen if it occurs.
+
+
+--- Page 20 ---
+Plan Risk Responses: Strategies for Opportunities
+20
+Escalate Opportunity is outside the scope of the project or exceed the 
+project manager authority. Escalated to relevant party in 
+organization
+Exploit Ensure everything is in place to increase the probability of the 
+occurrence of the risk
+Share Collaborate with another department or organization to exploit 
+a positive risk
+Enhance Identify the root cause of a positive risk so that you can 
+influence it for a greater likelihood of the opportunity occurring
+Accept Do nothing, hope for the best
+
+
+--- Page 21 ---
+Examples of risks in real life
+21
+Risk faced when organizing large scale outdoor event 
+- Extreme weather 
+
+
+
+--- Page 22 ---
+Examples of risks in real life
+22
+Risk in construction sites
+- Falling objects
+
+
+
+--- Page 23 ---
+Examples of risks in real life
+23
+Risk in driving to Malaysia before public holidays
+- Traffic jams at Causeway
+
+
+
+--- Page 24 ---
+Summary
+▪ Project Risk Management includes the processes of conducting risk management 
+planning, identification, analysis, response planning, response implementation, and 
+monitoring risk on a project.
+▪ Qualitative Risk Analysis is the process of prioritising individual project risks by assessing 
+their probability of occurrence and impact.
+▪ In Perform Quantitative Risk Analysis, EMV = Probability of event x Impact
+▪ There are different strategies for threats and opportunities in Plan Risk Responses.
+24

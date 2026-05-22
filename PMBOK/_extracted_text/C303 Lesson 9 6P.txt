@@ -1,0 +1,965 @@
+--- Page 1 ---
+Official (Closed) \ Non-Sensitive
+C303 IT Project Management
+Lesson 9 (Schedule Management)
+
+
+
+--- Page 2 ---
+Official (Closed) \ Non-Sensitive
+Learning Outcomes
+ Explain the use of the critical path method (CPM) in managing project schedule
+ Identify the critical paths
+ Create and assign project resources
+ Change task durations by adding resources
+ Revise a project schedule with elapsed duration and recurring tasks
+2
+
+
+--- Page 3 ---
+Official (Closed) \ Non-Sensitive
+Project Schedule Management
+Project Schedule Management includes the processes 
+required to manage the timely completion of the project.
+The Project Schedule Management processes are:
+ Plan Schedule Management
+ Define Activities
+ Sequence Activities
+ Estimate Activity Durations
+ Develop Schedule
+ Control Schedule
+(Monitoring & Controlling  Process Group)
+3
+Read Details in PMBOK Guide 6th Edition Part 1: 6. Project Schedule Management
+
+
+
+--- Page 4 ---
+Official (Closed) \ Non-Sensitive
+Project Schedule Network Diagram
+A project schedule network diagram is a graphical representation of the logical 
+relationships, also referred to as dependencies, among the project schedule activities.
+ Project duration is 16 days. This could be deducted by “observations”.  
+ Project typically consists more than 4 activities.
+ If it is too complicated,  “observations” method will NOT work.
+4
+A
+B
+C
+D
+Activity Duration (Days)
+A 3
+B 5
+C 9
+D 4
+
+
+--- Page 5 ---
+Official (Closed) \ Non-Sensitive
+Sequence Activities: Tools and Techniques
+The precedence diagramming method (PDM) is a technique used for constructing a schedule 
+model in which activities are represented by nodes and are graphically linked by one or more logical 
+relationships to show the sequence in which the activities are to be performed.
+ No activity exists in a vacuum. In a project plan, you must also be aware of the way activities 
+depend on each other. 
+ An activity dependency is a relationship between activities in which one activity depends on the 
+start or finish of other activities in order to begin or end. 
+5
+A
+B
+C
+Successor of A, D
+Predecessor of C, EPredecessors of B Successors of B
+Note:  Activity is often referred to as task.
+D
+EStart End
+
+
+--- Page 6 ---
+Official (Closed) \ Non-Sensitive
+Precedence Diagramming Method
+A predecessor activity is an activity that logically comes before a dependent 
+activity in a schedule.
+A successor activity is a dependent activity that logically comes after another 
+activity in a schedule.
+PDM includes four types of dependencies or logical relationships:
+ Finish-to-start (FS)
+ Finish-to-finish (FF)
+In PDM, FS is the most commonly used type of precedence relationship.
+6
+ Start-to-start (SS)
+ Start-to-finish (SF)
+
+
+--- Page 7 ---
+Official (Closed) \ Non-Sensitive
+Types of Activity Dependency
+FS,FF,SS,SF - For the above relationship, the first letter defines the predecessor behaviour 
+and the second letter is the successor:
+• Finish-to-start (FS)
+A successor activity cannot start until a predecessor activity has finished.
+• Finish-to-finish (FF)
+A successor activity cannot finish until a predecessor activity has finished.
+• Start-to-start (SS)
+A successor activity cannot start until a predecessor activity has started.
+• Start-to-finish (SF)
+A successor activity cannot finish until a predecessor activity has started.
+7
+
+
+--- Page 8 ---
+Official (Closed) \ Non-Sensitive
+Types of Activity Dependency
+8
+A: Purchase 
+Hardware
+B: Install 
+Hardware B: Create Testing 
+Report
+A:  Do Testing
+B: Code
+A: Design
+B: Man call-centre 
+(morning shift)
+A: Man call-centre 
+(evening shift)
+Finish-to-Start (FS) Finish-to-Finish (FF)
+Start-to-Finish (SF)Start-to-Start (SS)
+
+
+--- Page 9 ---
+Official (Closed) \ Non-Sensitive
+Lead Time between Activities
+• When Task A is still running and Task B starts, this is called LEAD. The balance of time 
+for Task A is known as the LEAD time. Lead Time is the overlap between the Task A and 
+Task B.
+• Lead is the acceleration of a successor activity.
+• Lead Time can occur in all types of dependencies – Start to Start, Start to Finish, Finish 
+to Finish and Finish to Start.
+• Note that some part of Task B will be done in parallel with Task A.
+9
+Read Details in PMBOK Guide 6th Edition Part 1: 6.3.2.3 Leads and Lags
+Task A
+Task B
+Finish to Start Activity with LEAD TIME
+
+
+--- Page 10 ---
+Official (Closed) \ Non-Sensitive
+Lead Time between Activities
+10
+• Task A and Task B has finish to start dependency.
+• To complete the above project, will require 10 days.
+• Assume it takes 1 day to write 2 pages of the report.
+• Assume it takes 1 day to review 3 pages of report.
+• If Task B can start on the 4th day, it will only take a total of 7 days to complete. 
+Lead time (shown in green) is 3 days.
+Task  Description Duration (Days)
+A Write 12 page Report 6
+B Review 12 page Report 4
+Task Day 1 Day 2 Day 3 Day 4 Day 5 Day 6 Day 7
+A Write 2 
+pages
+Write 2 
+pages
+Write 2 
+pages
+Write 2 
+pages
+Write 2 
+pages
+Write 2 
+pages
+B Review 3 
+pages
+Review 3 
+pages
+Review 3 
+pages
+Review 3 
+pages
+
+
+--- Page 11 ---
+Official (Closed) \ Non-Sensitive
+Lead Time between Activities
+11
+• Lead is always denoted by a negative sign. For the above it means Start of Task B 
+before Finish of Task A with a lead of 3 days.
+• Lead Time can occur in all types of dependencies – Start to Start, Start to Finish, 
+Finish to Finish and Finish to Start.
+Assumption: All duration in days
+Task A ( 6 days)
+Task B (4 days)FS-3d
+
+
+--- Page 12 ---
+Official (Closed) \ Non-Sensitive
+Lag Time between Activities
+12
+• When Task A completes, if there is a delay or wait period before Task B starts, this is 
+called Lag and the delay is known as the Lag Time.
+• Lag Time can occur in all types of dependencies – Start to Start, Start to Finish, 
+Finish to Finish and Finish to Start.
+Note that Task A must complete before Task B can start.
+Task A Task B
+Lag Time
+
+
+--- Page 13 ---
+Official (Closed) \ Non-Sensitive
+Lag Time between Activities
+13
+• Assume Task A and Task B has finish to start dependency.
+• To complete the above project, will require 2 days.
+• Assume it takes 1 day to cement plastering of wall.
+• Assume it takes 1 day to paint the wall.
+• However, cement needs 1 day to dry. Lag time (shown in green) is 1 day.
+• Total project duration is 3 days.
+Task Description Duration (Days)
+A Cement Plastering of Wall 1
+B Painting of Wall 1
+Task Day 1 Day 2 Day 3
+A Cement Plastering of Wall
+1 day to dry
+B Painting of  Wall
+
+
+--- Page 14 ---
+Official (Closed) \ Non-Sensitive
+Lag Time between Activities
+14
+Task A
+Task B
+FS+2d
+Lag is always denoted by a 
+positive sign. For the above it 
+means Task B can start 2 days 
+after Task A finish.
+Task A
+Task B
+SS+2d
+Lag is always denoted by a 
+positive sign. For the above it 
+means Task B can start 2 days 
+after start of Task A.d
+Assumption: All duration in days
+
+
+--- Page 15 ---
+Official (Closed) \ Non-Sensitive
+Lag Time between Activities
+15
+Task A
+Task B
+FF+2d
+Lag is always denoted by a 
+positive sign. For the above it 
+means Task B can finish 2 
+days after Task A finish.
+Task A
+Task B
+SF+2d
+Lag is always denoted by a 
+positive sign. For the above it 
+means Task B can finish 2 
+days after start of Task A.
+Assumption: All duration in days
+
+
+--- Page 16 ---
+Official (Closed) \ Non-Sensitive
+Critical Path Method (CPM)
+16
+The critical path method (CPM) is used to estimate the 
+minimum project duration and determine the amount of 
+schedule flexibility on the logical network paths within the 
+schedule model.
+This schedule network analysis technique calculates the early 
+start, early finish, late start, and late finish dates for all 
+activities by performing a forward and backward pass analysis 
+through the schedule network.
+Key Points:
+ Used when the estimated duration of activities are 
+predictable.
+ Does not take into account the uncertainties involved in 
+estimation.
+ Ignores the probabilistic element of the estimation.
+
+
+
+--- Page 17 ---
+Official (Closed) \ Non-Sensitive
+Activity Representation in Critical Path Method (CPM)
+17
+ EST – Earliest Start Time of activity
+ EFT – Earliest Finish Time of activity
+ LST – Latest Start Time of activity
+ LFT – Latest Finish Time of activity 
+ Total Float (Slack) - Amount of time an activity can be 
+delayed or extended without affecting the project end date
+EST Duration EFT
+Activity No./Description
+LST Float / Slack LFT
+
+
+--- Page 18 ---
+Official (Closed) \ Non-Sensitive
+Total Float
+18
+The amount of time that a schedule activity can be delayed or extended from its early 
+start date without delaying the project ﬁnish date or violating a schedule constraint.
+Formula to calculate total float:
+LS (Late Start) – ES (Early Start) or LF (Late, Finish) – EF (Early Finish)
+
+
+--- Page 19 ---
+Official (Closed) \ Non-Sensitive
+Free Float
+19
+The amount of time that a schedule activity can be delayed without delaying the 
+early start date of any successor or violating a schedule constraint.
+ Formula to calculate Free Float is
+ES (of successor) – EF of current activity
+
+
+--- Page 20 ---
+Official (Closed) \ Non-Sensitive
+Total Float vs Free Float
+20
+Total Float Free Float
+Calculated at path level of 
+activities
+Calculated at the activity level
+Define flexibility of a path w.r.t 
+project end date
+Define flexibility of activity w.r.t 
+its successor start
+Formula: LS-ES or LF-EF Formula: ES (of successors) – 
+EF of current activity 
+Can come into existence if 
+network diagram has multiple 
+path and there are activities 
+which are not there on Critical 
+Path
+Can come into existence if 
+successor is having more than 
+one activity converging on it or 
+the successor activity is having 
+a constraint applied
+
+
+--- Page 21 ---
+A
+B
+C
+D
+Activity Duration 
+(Days)
+A 3
+B 5
+C 9
+D 4
+3
+A
+5
+B
+9
+C
+4
+D
+CPM - Example
+
+
+--- Page 22 ---
+3
+A
+5
+B
+9
+C
+4
+D
+0 3
+3
+3
+8
+12
+12 16
+1612
+12
+123
+30 0
+0
+0
+4
+Phase 3: Calculations of float/slack
+7
+Phase 1: Forward pass calculations
+Phase 2: Backward pass calculations
+Phase 4: Identification of critical path
+EST Duration EFT
+Activity No.
+LST Float/Slack LFT
+Legend
+CPM – 4 Phases
+
+
+--- Page 23 ---
+3
+A
+5
+B
+9
+C
+4
+D
+0
+EST for the starting activity is always 0
+Phase 1: Forward pass calculations EST Duration EFT
+Activity No.
+LST Float/Slack LFT
+Legend
+CPM Phase 1 – Forward Pass Calculations
+
+
+--- Page 24 ---
+3
+A
+5
+B
+9
+C
+4
+D
+0 3
+Phase 1: Forward pass calculations
+EFT(A) = EST(A) + Duration (A)
+= 0 + 3
+= 3
+EST Duration EFT
+Activity No.
+LST Float/Slack LFT
+Legend
+CPM Phase 1 – Forward Pass Calculations
+
+
+--- Page 25 ---
+3
+A
+5
+B
+9
+C
+4
+D
+0 3
+Phase 1: Forward pass calculations
+3
+3
+EST(B) = EFT(A) = 3
+EST(C) = EFT(A) = 3
+EST Duration EFT
+Activity No.
+LST Float/Slack LFT
+Legend
+CPM Phase 1 – Forward Pass Calculations
+
+
+--- Page 26 ---
+3
+A
+5
+B
+9
+C
+4
+D
+0 3
+Phase 1: Forward pass calculations
+3
+3
+8
+12
+EST Duration EFT
+Activity No.
+LST Float/Slack LFT
+Legend
+CPM Phase 1 – Forward Pass Calculations
+
+
+--- Page 27 ---
+3
+A
+5
+B
+9
+C
+4
+D
+0 3
+Phase 1: Forward pass calculations
+3
+3
+8
+12
+12
+EST(D) = MAX [  EFT(B), EFT(C)  ]
+= maximum ( 8, 12 )
+= 12
+EST Duration EFT
+Activity No.
+LST Float/Slack LFT
+Legend
+CPM Phase 1 – Forward Pass Calculations
+
+
+--- Page 28 ---
+3
+A
+5
+B
+9
+C
+4
+D
+0 3
+Phase 1: Forward pass calculations
+3
+3
+8
+12
+12 16
+16 is also the project duration
+EST Duration EFT
+Activity No.
+LST Float/Slack LFT
+Legend
+CPM Phase 1 – Forward Pass Calculations
+
+
+--- Page 29 ---
+3
+A
+5
+B
+9
+C
+4
+D
+0 3
+Phase 1: Forward pass calculations (Completed)
+3
+3
+8
+12
+12 16
+Phase 2: Backward pass calculations
+16
+LFT(D) = EFT(D) = 16
+EST Duration EFT
+Activity No.
+LST Float/Slack LFT
+Legend
+CPM Phase 2 – Backward Pass Calculations
+
+
+--- Page 30 ---
+LST(D)    = LFT(D) – Duration (D)  = 16 – 
+4
+= 12
+3
+A
+5
+B
+9
+C
+4
+D
+0 3
+Phase 1: Forward pass calculations (Completed)
+3
+3
+8
+12
+12 16
+Phase 2: Backward pass calculations
+1612
+EST Duration EFT
+Activity No.
+LST Float/Slack LFT
+Legend
+CPM Phase 2 – Backward Pass Calculations
+
+
+--- Page 31 ---
+3
+A
+5
+B
+9
+C
+4
+D
+0 3
+Phase 1: Forward pass calculations (Completed)
+3
+3
+8
+12
+12 16
+Phase 2: Backward pass calculations
+1612
+12
+12
+LFT(B) = LST(D) = 12
+LFT(C) = LST(D) = 12
+EST Duration EFT
+Activity No.
+LST Float/Slack LFT
+Legend
+CPM Phase 2 – Backward Pass Calculations
+
+
+--- Page 32 ---
+3
+A
+5
+B
+9
+C
+4
+D
+0 3
+Phase 1: Forward pass calculations (Completed)
+3
+3
+8
+12
+12 16
+Phase 2: Backward pass calculations
+1612
+12
+12
+7
+3
+EST Duration EFT
+Activity No.
+LST Float/Slack LFT
+Legend
+CPM Phase 2 – Backward Pass Calculations
+
+
+--- Page 33 ---
+3
+A
+5
+B
+9
+C
+4
+D
+0 3
+Phase 1: Forward pass calculations (Completed)
+3
+3
+8
+12
+12 16
+Phase 2: Backward pass calculations
+1612
+12
+12
+7
+3
+LFT(A) = MIN[  LST(B),  LST(C)  ]
+= minimum ( 7, 3 )
+= 3
+3
+EST Duration EFT
+Activity No.
+LST Float/Slack LFT
+Legend
+CPM Phase 2 – Backward Pass Calculations
+
+
+--- Page 34 ---
+3
+A
+5
+B
+9
+C
+4
+D
+0 3
+Phase 1: Forward pass calculations (Completed)
+3
+3
+8
+12
+12 16
+Phase 2: Backward pass calculations (Completed)
+1612
+12
+12
+7
+3
+30
+EST Duration EFT
+Activity No.
+LST Float/Slack LFT
+Legend
+CPM Phase 2 – Backward Pass Calculations
+
+
+--- Page 35 ---
+3
+A
+5
+B
+9
+C
+4
+D
+0 3
+Phase 1: Forward pass calculations (Completed)
+3
+3
+8
+12
+12 16
+Phase 2: Backward pass calculations (Completed)
+1612
+12
+12
+7
+3
+30
+Phase 3: Calculations of float/slack
+0
+Float(A) 
+= LST(A) – EST (A)
+= 0 – 0
+= 0
+Float(A) 
+= LFT(A) – EFT (A)
+= 3 – 3
+= 0
+OR
+EST Duration EFT
+Activity No.
+LST Float/Slack LFT
+Legend
+CPM Phase 3 – Total Float/Slack Calculations
+
+
+--- Page 36 ---
+3
+A
+5
+B
+9
+C
+4
+D
+0 3
+Phase 1: Forward pass calculations (Completed)
+3
+3
+8
+12
+12 16
+Phase 2: Backward pass calculations (Completed)
+1612
+12
+12
+7
+3
+30
+Phase 3: Calculations of float/slack (Completed)
+0
+4
+0
+0
+EST Duration EFT
+Activity No.
+LST Float/Slack LFT
+Legend
+CPM Phase 3 – Total Float/Slack Calculations
+
+
+--- Page 37 ---
+3
+A
+5
+B
+9
+C
+4
+D
+0 3
+Phase 1: Forward pass calculations (Completed)
+3
+3
+8
+12
+12 16
+Phase 2: Backward pass calculations (Completed)
+1612
+12
+12
+7
+3
+30
+Phase 3: Calculations of float/slack (Completed)
+0
+4
+0
+0
+Phase 4: Identification of critical path
+Activities on the Critical Path:
+ A C D
+(ordered according to activity dependencies)
+(Completed)
+EST Duration EFT
+Activity No.
+LST Float/Slack LFT
+Legend
+CPM Phase 4 – Critical Path Identification
+
+
+--- Page 38 ---
+3
+A
+5
+B
+9
+C
+4
+D
+0 3
+Phase 1: Forward pass calculations (Completed)
+3
+3
+8
+12
+12 16
+Phase 2: Backward pass calculations (Completed)
+1612
+12
+12
+7
+3
+30
+Calculations of float/slack (Completed)
+0
+4
+0
+0
+EST Duration EFT
+Activity No.
+LST Float/Slack LFT
+Legend
+FF = ES of successor activity – EF of current activity 
+A FF  = 3-3=0
+B FF = 12-8=4 
+C FF = 12-12 = 0
+CPM  – Free Float Calculations
+
+
+--- Page 39 ---
+Official (Closed) \ Non-Sensitive
+Free Float
+39
+ Free Float <= Total Float for that activity
+ Free Float can only occur when 2 or more activities share a common successor.
+ If there are 2 successors, then:
+FF of current activity = min (ES of successor1, ES of successor 2) – EF of current activity 
+ There is no free float on any activity on the critical path.
+
+
+--- Page 40 ---
+Official (Closed) \ Non-Sensitive
+What is a Critical Path?
+40
+It is the longest (duration) path of planned activities through the network diagram and 
+determines the shortest possible time to complete a project.
+
+
+--- Page 41 ---
+Official (Closed) \ Non-Sensitive
+Implications of a Change in an Activity’s Duration
+41
+• If any activity on the critical path finished later than expected (i.e. the calculated 
+EFT), the project duration will be extended
+• If any activity on the critical path finished earlier than expected, the project duration 
+will be shortened
+• If any activity NOT on the critical path finished earlier than expected, the project 
+duration will remain the same
+• If any activity NOT on the critical path finished later than expected, the project 
+duration may be extended
+
+
+--- Page 42 ---
+Official (Closed) \ Non-Sensitive
+Analysis
+42
+• The critical activities are A,C,D as they have zero float.
+o Activities must be listed in order according to the activity dependencies
+• If any of these activities exceeds their expected durations, the project end date will 
+slip
+• The overall project duration will be 16 days, assuming we do not take into 
+considerations of holidays and weekends
+
+
+--- Page 43 ---
+Official (Closed) \ Non-Sensitive
+Important Activities to Monitor
+43
+Anywhere on the critical path:
+• If any activity is delayed, it will delay all of its successors  
+• A small risk of delay for each activity adds up to a large delay for the overall task 
+sequence.
+Where a critical activity has many predecessors:
+• If any one predecessor activity is delayed, then the activity may also be delayed.
+Where a critical activity has many successors:
+• If any one predecessor activity is delayed, then the successor activity may also be 
+delayed.
+
+
+--- Page 44 ---
+Official (Closed) \ Non-Sensitive
+Summary: Steps To Find Critical Path
+45
+1. List down the project 
+activities and duration
+2. Analyse and establish activity 
+dependencies
+3. Draw Activity Network 
+Diagram
+7. Identify activities with zero 
+float
+5. Perform backward pass
+6. Calculate float for all 
+activities
+4. Perform forward pass
+
+
+--- Page 45 ---
+Official (Closed) \ Non-Sensitive
+Summary
+• PDM activities are represented by nodes and linked by relationships to show the sequence 
+in which the activities are to be performed.
+• Critical Path is the longest (duration) path of planned activities through the network 
+diagram and determines the shortest possible time to complete a project.
+• Total Float (Slack) is the amount of time an activity can be delayed or extended without 
+affecting the project end date.
+• Formula to calculate total float is LS (Late Start) – ES (Early Start) or LF (Late, Finish) – 
+EF (Early Finish).
+46
+
+
+--- Page 46 ---
+Official (Closed) \ Non-Sensitive
+Thank you!
