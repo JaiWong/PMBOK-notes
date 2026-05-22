@@ -432,3 +432,32 @@ PDSEDC = Plan schedule, Define, Sequence, Estimate, Develop, Control
 - I can identify critical path and float formulas.
 
 If all seven are yes, you are exam-ready.
+
+---
+
+## 15) Common Chapter Q&A
+
+- **Chapter 1: First-Principles Core**
+  - Q: What is the simplest way to tell a project from operations?
+  - A: A project is temporary and creates a unique outcome; operations are ongoing and repetitive.
+- **Chapter 2: PMBOK 6 Framework Essentials**
+  - Q: What is the difference between process groups and knowledge areas?
+  - A: Process groups describe when work happens in the project life cycle; knowledge areas describe what project management knowledge is being applied.
+- **Chapter 3: PMBOK 7 Shift**
+  - Q: Why does PMBOK 7 matter in exam answers?
+  - A: It shifts focus to principles, performance domains, tailoring, and value delivery instead of heavy ITTO memorization.
+- **Chapter 4: Delivery Approaches + Cadence**
+  - Q: When should you choose adaptive delivery over predictive delivery?
+  - A: Choose adaptive delivery when requirements are still evolving and frequent feedback is needed.
+- **Chapter 5: Scope Management**
+  - Q: What is scope creep and how do you control it?
+  - A: Scope creep is uncontrolled expansion of work. Control it by reviewing change requests, assessing impact, getting formal approval, and updating baselines.
+- **Chapter 6: Risk Management**
+  - Q: What is the difference between qualitative risk analysis and EMV?
+  - A: Qualitative analysis ranks risks by probability and impact; EMV is a quantitative calculation using probability × impact to compare expected value.
+- **Chapter 7: Schedule Management + CPM**
+  - Q: What is the critical path?
+  - A: It is the longest-duration path with zero total float, so any delay on it delays the project finish date.
+- **Chapter 8: Stakeholders, Roles, and Governance**
+  - Q: What is the sponsor's role versus the project manager's role?
+  - A: The sponsor funds and authorizes the project at a strategic level, while the project manager plans, coordinates, and controls day-to-day execution.
